@@ -1,0 +1,64 @@
+---
+title: "RELATÓRIO DE ANÁLISE"
+subtitle: "Análise Bibliomérica de ML no Futebol"
+author: "Igor Garcia e Victor Valerio"
+date: "`r Sys.Date()`"
+output:
+  rmdformats::downcute:
+    self_contained: true
+    default_style: "light"
+    downcute_theme: "default"
+---
+
+
+```{r setup, include=FALSE}
+## Global options
+knitr::opts_chunk$set(cache = TRUE)
+```
+
+
+# INTRODUÇÃO
+
+## Objetivo do Documento
+
+Este relatório foi organizado com o objetivo de avaliar como a literatura 
+científica vem abordando o tema de Machine Learning aplicado ao futebol. 
+
+## Pesquisa Realizada
+
+Foram buscados artigos na Base _**web of Science**_ na data 07-08-2025, foram 
+pesquisadas as palavras chave:
+
+- Machine Learning 
+- Soccer
+- Injury
+
+Quantos documentos foram encontrados.
+
+
+# VISÃO GERAL DOS ARTIGOS
+
+Esta seção será dedicada a criação de gráficos a respeito das publicações 
+científicas ao redor do mundo.
+
+## Análise
+
+- Objetivo: Está alinhado ao que queremos?
+- Dataset: Vamos conseguir reproduzir?
+- Modelo matemático: Vamos conseguir aplicar?
+- Qualidade do Modelo (resultado): A aplicação tem bom desempenho?
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+library(magrittr)
+
+quadro_artigos <- readxl::read_xlsx(path = 'quadro_artigos.xlsx') %>% 
+  dplyr::select(-title)
+
+quadro_artigos %>% 
+ DT::datatable()
+```
+
+
+# PROPOSTA
+
+Aplicar isso para o seu clube!

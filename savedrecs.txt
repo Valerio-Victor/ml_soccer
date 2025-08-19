@@ -1,0 +1,1225 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Majumdar, A
+   Bakirov, R
+   Hodges, D
+   McCullagh, S
+   Rees, T
+AF Majumdar, Aritra
+   Bakirov, Rashid
+   Hodges, Dan
+   McCullagh, Sean
+   Rees, Tim
+TI A multi-season machine learning approach to examine the training load
+   and injury relationship in professional soccer
+SO JOURNAL OF SPORTS ANALYTICS
+LA English
+DT Article
+DE Soccer injury; predictive analytics; machine learning; English premier
+   league; artificial neural network
+ID RISK; PLAYERS
+AB OBJECTIVES: The purpose of this study was to use machine learning to examine the relationship between training load and soccer injury with a multi-season dataset from one English Premier League club.
+   METHODS: Participants were 35 male professional soccer players (aged 25.79 +/- 3.75 years, range 18-37 years; height 1.80 +/- 0.07 m, range 1.63-1.95 m; weight 80.70 +/- 6.78 kg, range 66.03-93.70 kg), with data collected from the 2014-2015 season until the 2018-2019 season. A total of 106 training loads variables (40 GPS data, 6 personal information, 14 physical data, 4 psychological data and 14 ACWR, 14 MSWR and 14 EWMA data) were examined in relation to 133 non-contact injuries, with a high imbalance ratio of 0.013.
+   RESULTS: XGBoost and Artificial Neural Network were implemented to train the machine learning models using four and a half seasons' data, with the developed models subsequently tested on the following half season's data. During the first four and a half seasons, there were 341 injuries; during the next half season there were 37 injuries. To interpret and visualize the output of each model and the contribution of each feature (i.e., training load) towards the model, we used the Shapley Additive Explanations (SHAP) approach. Of 37 injuries, XGBoost correctly predicted 26 injuries, with recall and precision of 73% and 10% respectively. Artificial Neural Network correctly predicted 28 injuries, with recall and precision of 77% and 13% respectively. In the model using Artificial Neural Network (the relatively more accurate model), last injury area and weight appeared to be the most important features contributing to the prediction of injury.
+   CONCLUSIONS: This was the first study of its kind to use Artificial Neural Network and a multi-season dataset for injury prediction. Our results demonstrate the potential to predict injuries with high recall, thereby identifying most of the injury cases, albeit, due to high class imbalance, precision suffered. This approach to using machine learning provides potentially valuable insights for soccer organizations and practitioners when monitoring load injuries.
+C1 [Majumdar, Aritra; Rees, Tim] Bournemouth Univ, Dept Rehabil & Sport Sci, Poole, England.
+   [Bakirov, Rashid] Bournemouth Univ, Dept Comp Informat, Poole, England.
+   [Hodges, Dan] Newcastle United FC, AFC Bournemouth & Head Performance, Sport Sci, Dan Hodges, Newcastle, NSW, Australia.
+   [McCullagh, Sean] AFC Bournemouth, Dorset, England.
+C3 Bournemouth University; Bournemouth University
+RP Majumdar, A (corresponding author), Bournemouth Univ, Fac Hlth & Social Sci, Dept Rehabil & Sport Sci, Poole BH12 5BB, England.
+EM amajumdar@bournemouth.ac.uk
+OI Rees, Tim/0000-0001-5498-0145; Majumdar, Aritra/0000-0002-5052-8415;
+   Bakirov, Rashid/0000-0002-2809-9626
+CR Ayala F, 2019, INT J SPORTS MED, V40, P344, DOI 10.1055/a-0826-1955
+   Belle V, 2020, Arxiv, DOI arXiv:2009.11698
+   Bohr A, 2020, Artificial Intelligence in Healthcare, P25, DOI [10.1016/B978-0-12-818438-7.00002-2, DOI 10.1016/B978-0-12-818438-7.00002-2]
+   Bourdon PC, 2017, INT J SPORT PHYSIOL, V12, P161, DOI 10.1123/IJSPP.2017-0208
+   Bowen L, 2020, BRIT J SPORT MED, V54, P731, DOI 10.1136/bjsports-2018-099422
+   Chawla NV, 2002, J ARTIF INTELL RES, V16, P321, DOI 10.1613/jair.953
+   Chen TQ, 2016, KDD'16: PROCEEDINGS OF THE 22ND ACM SIGKDD INTERNATIONAL CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING, P785, DOI 10.1145/2939672.2939785
+   Eliakim E, 2020, BMJ OPEN SPORT EXERC, V6, DOI 10.1136/bmjsem-2019-000675
+   Emmert-Streib F, 2020, FRONT ARTIF INTELL, V3, DOI 10.3389/frai.2020.00004
+   Gupta S, 2018, KNOWL ENG REV, V33, DOI 10.1017/S0269888918000115
+   Guyon I, 2002, MACH LEARN, V46, P389, DOI 10.1023/A:1012487302797
+   Halson SL, 2014, SPORTS MED, V44, pS139, DOI 10.1007/s40279-014-0253-z
+   Hulin BT, 2014, BRIT J SPORT MED, V48, P708, DOI 10.1136/bjsports-2013-092524
+   Ibrahimovi M., 2021, INT J PHYS ED FITNES, V10, P52, DOI [10.34256/ijpefs2126, DOI 10.34256/IJPEFS2126]
+   Impellizzeri FM, 2021, SPORTS MED, V51, P581, DOI 10.1007/s40279-020-01378-6
+   Johnson JM, 2019, J BIG DATA-GER, V6, DOI 10.1186/s40537-019-0192-5
+   Jones A, 2019, PHYS THER SPORT, V35, P18, DOI 10.1016/j.ptsp.2018.10.011
+   Kalkhoven JT, 2021, SPORTS MED, V51, P1137, DOI 10.1007/s40279-020-01413-6
+   Kampakis S, 2016, Arxiv, DOI arXiv:1609.07480
+   Kiesow H, 2021, COMMUN BIOL, V4, DOI 10.1038/s42003-020-01559-z
+   López-Valenciano A, 2018, MED SCI SPORT EXER, V50, P915, DOI 10.1249/MSS.0000000000001535
+   Loyola-González O, 2019, IEEE ACCESS, V7, P154096, DOI 10.1109/ACCESS.2019.2949286
+   Lundberg SM, 2017, ADV NEUR IN, V30
+   Majumdar A, 2022, SPORTS MED-OPEN, V8, DOI 10.1186/s40798-022-00465-4
+   Mehlig B, 2021, Arxiv, DOI [arXiv:1901.05639, DOI 10.1017/9781108860604]
+   Naglah A, 2018, IEEE INT SYMP SIGNAL, P459, DOI 10.1109/ISSPIT.2018.8642739
+   Oliver JL, 2020, J SCI MED SPORT, V23, P1044, DOI 10.1016/j.jsams.2020.04.021
+   Owoeye OBA, 2020, SPORTS MED-OPEN, V6, DOI 10.1186/s40798-020-00274-7
+   Rahnama N, 2011, INT J PREVENTIVE MED, V2, P38
+   Rommers N, 2020, MED SCI SPORT EXER, V52, P1745, DOI 10.1249/MSS.0000000000002305
+   Rossi A, 2022, SPORTS, V10, DOI 10.3390/sports10010005
+   Rossi A, 2018, PLOS ONE, V13, DOI 10.1371/journal.pone.0201264
+   Sáez JA, 2019, IEEE ACCESS, V7, P83396, DOI 10.1109/ACCESS.2019.2925300
+   Shahee SA, 2021, DATA MIN KNOWL DISC, V35, P1654, DOI 10.1007/s10618-021-00766-4
+   Tang W., 2010, IEEE Xplore, DOI [10.1109/ICIF.2010.5712008, DOI 10.1109/ICIF.2010.5712008]
+   Vallance E, 2020, APPL SCI-BASEL, V10, DOI 10.3390/app10155261
+   Van Eetvelde H, 2021, J EXP ORTHOP, V8, DOI 10.1186/s40634-021-00346-x
+   Venturelli M, 2011, J SCI MED SPORT, V14, P293, DOI 10.1016/j.jsams.2011.02.013
+   Yang L, 2021, IEEE GLOB COMM CONF, DOI 10.1109/GLOBECOM46510.2021.9685338
+NR 39
+TC 3
+Z9 3
+U1 6
+U2 14
+PU SAGE PUBLICATIONS INC
+PI THOUSAND OAKS
+PA 2455 TELLER RD, THOUSAND OAKS, CA 91320 USA
+SN 2215-020X
+EI 2215-0218
+J9 J SPORT ANAL
+JI J. Sport Anal.
+PY 2024
+VL 10
+IS 1
+BP 47
+EP 65
+DI 10.3233/JSA-240718
+PG 19
+WC Hospitality, Leisure, Sport & Tourism; Social Sciences, Mathematical
+   Methods; Sport Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Social Sciences - Other Topics; Mathematical Methods In Social Sciences;
+   Sport Sciences
+GA OR6Q1
+UT WOS:001209043400001
+OA Green Accepted, gold
+DA 2025-08-08
+ER
+
+PT J
+AU Ren, YY
+   Wang, CY
+   Zhang, L
+   Lu, AM
+AF Ren, Yuanyuan
+   Wang, Cenyi
+   Zhang, Lei
+   Lu, Aming
+TI The effects of visual cognitive tasks on landing stability and lower
+   extremity injury risk in high-level soccer players
+SO GAIT & POSTURE
+LA English
+DT Article
+DE Visual cognitive tasks; Landing stability; Lower extremity injury;
+   Athletes
+ID MULTIPLE-OBJECT TRACKING; PERFORMANCE; INTERFERENCE; ATTENTION; BALANCE;
+   ABILITY; JUMP
+AB Background: Visual cognition plays a pivotal role in sports. It is widely recognized that there is an intriguing coupling that they could affect each other through interaction between visual cognition and motor control, but few studies linked the effects of visual cognitive tasks on landing stability to postural control and injury risk.
+   Research question: Whether visual cognitive tasks affect the landing stability and lower limb injury risk of professional soccer players?
+   Methods: The current study used a three-dimensional Multiple Object Tracking (MOT) task to simulate visual cognitive difficulties experienced in soccer matches. Fifteen male high-level soccer athletes (height: 181.43 +/- 7.36 cm, weight: 75.37 +/- 10.67 kg, training years: 10.07 +/- 2.98 yr) from our school team were recruited and completed a landing action from a high platform with and without MOT tasks. Vicon infrared high-speed motion capture system and three-dimensional force measuring platform were used to collect various outcomes simultaneously.
+   Results: The Time to Stabilization (TTS) during landing was significantly prolonged, while the Medial-Lateral Stability Index (MLSI), Anterior-Posterior Stability (APSI), Dynamic Postural Index Stability Index (DPSI), the trajectory lengths, and envelope area of COP during landing were also increased during MOT dual-task.
+   Discussion: The decline of these indicators reflected the deterioration in postural stability and greater requirements for maintaining balance which could increase the risk of injury in soccer athletes. We advocate that adequate visual attention and visual information processing might play critical roles in maintaining dynamic balance through the supraspinal neural network.
+C1 [Ren, Yuanyuan; Wang, Cenyi; Zhang, Lei; Lu, Aming] Soochow Univ, Phys Educ & Sport Sci, Suzhou, Peoples R China.
+C3 Soochow University - China
+RP Zhang, L; Lu, AM (corresponding author), Soochow Univ, Phys Educ & Sport Sci, Suzhou, Peoples R China.
+EM yuanyuanren2021@126.com; cenyiwang@126.com; leizhang202107@163.com;
+   luamingsu@126.com
+OI Ren, Yuanyuan/0000-0003-4807-3850
+FU Innovation Project of Postgraduate Training in Jiangsu Province Bureau
+   [KYCX21_2909]
+FX Funding This work was supported by the Innovation Project of
+   Postgraduate Training in Jiangsu Province Bureau (NO. KYCX21_2909)
+   awarded to Yuanyuan Ren.
+CR Almonroeder TG, 2019, SPORT BIOMECH, V18, P264, DOI 10.1080/14763141.2017.1391327
+   Alves H, 2013, FRONT PSYCHOL, V4, DOI 10.3389/fpsyg.2013.00036
+   Bayot M, 2018, NEUROPHYSIOL CLIN, V48, P361, DOI 10.1016/j.neucli.2018.10.003
+   Beavan A, 2020, PSYCHOL SPORT EXERC, V49, DOI 10.1016/j.psychsport.2020.101677
+   Cerulli G, 2003, KNEE SURG SPORT TR A, V11, P307, DOI 10.1007/s00167-003-0403-6
+   Chen YC, 2021, FRONT AGING NEUROSCI, V13, DOI 10.3389/fnagi.2021.632553
+   Chesney DL, 2011, ATTEN PERCEPT PSYCHO, V73, P2457, DOI 10.3758/s13414-011-0204-9
+   Dahlin E, 2008, SCIENCE, V320, P1510, DOI 10.1126/science.1155466
+   Dai BY, 2018, SPORT BIOMECH, V17, P192, DOI 10.1080/14763141.2016.1265579
+   Dana A, 2021, NEUROL SCI, V42, P5107, DOI 10.1007/s10072-021-05184-4
+   Ehmann P, 2021, PSYCHOL SPORT EXERC, V55, DOI 10.1016/j.psychsport.2021.101952
+   Fortenbaugh FC, 2015, PSYCHOL SCI, V26, P1497, DOI 10.1177/0956797615594896
+   Gabbett TJ, 2008, J STRENGTH COND RES, V22, P2027, DOI 10.1519/JSC.0b013e3181887f34
+   Hagins M, 2007, CLIN BIOMECH, V22, P1030, DOI 10.1016/j.clinbiomech.2007.07.012
+   Jin P, 2020, PEERJ, V8, DOI 10.7717/peerj.9803
+   Kim KM, 2021, J SPORT REHABIL, V30, P166, DOI 10.1123/jsr.2019-0466
+   Komagata J, 2021, EUR J PHYS REHAB MED, V57, P13, DOI 10.23736/S1973-9087.20.06184-5
+   Lesch KJ, 2021, FRONT SPORTS ACT LIV, V3, DOI 10.3389/fspor.2021.688993
+   Low DC, 2018, SPORTS MED, V48, P241, DOI 10.1007/s40279-017-0801-4
+   MCKINLEY P, 1992, EXP BRAIN RES, V90, P427
+   Mejane J, 2019, KNEE, V26, P52, DOI 10.1016/j.knee.2018.10.017
+   Park SY, 2021, INT J ENV RES PUB HE, V18, DOI 10.3390/ijerph18094862
+   PASHLER H, 1994, PSYCHOL BULL, V116, P220, DOI 10.1037/0033-2909.116.2.220
+   Pau M, 2016, PHYS THER SPORT, V22, P11, DOI 10.1016/j.ptsp.2016.05.008
+   Plisky PJ, 2006, J ORTHOP SPORT PHYS, V36, P911, DOI 10.2519/jospt.2006.2244
+   Pothier K, 2015, J GERONTOL B-PSYCHOL, V70, P840, DOI 10.1093/geronb/gbu047
+   Qiu FH, 2018, PEERJ, V6, DOI 10.7717/peerj.5732
+   Romeas T, 2016, PSYCHOL SPORT EXERC, V22, P1, DOI 10.1016/j.psychsport.2015.06.002
+   Schilaty ND, 2019, AM J SPORT MED, V47, P2143, DOI 10.1177/0363546519854286
+   Sliwinski MJ, 2006, PSYCHOL AGING, V21, P545, DOI 10.1037/0882-7974.21.3.545
+   Terry ME, 2021, ATTEN PERCEPT PSYCHO, V83, P1907, DOI 10.3758/s13414-021-02291-4
+   Trick LM, 2012, ATTEN PERCEPT PSYCHO, V74, P300, DOI 10.3758/s13414-011-0235-2
+   Tsang WWN, 2012, EUR J APPL PHYSIOL, V112, P2663, DOI 10.1007/s00421-011-2243-2
+   Tullo D, 2018, INTELLIGENCE, V69, P158, DOI 10.1016/j.intell.2018.06.001
+   Wang I.L., 2021, APPL BIONICS BIOMECH, P1
+   Webster KE, 2021, OPEN ACCESS J SPORTS, V12, P33, DOI 10.2147/OAJSM.S250414
+   Wikstrom EA, 2005, J ATHL TRAINING, V40, P305
+   Wilke J, 2021, BIOL SPORT, V38, P123, DOI 10.5114/biolsport.2020.97070
+   Wilkerson GB, 2015, J ATHL TRAINING, V50, P643, DOI 10.4085/1062-6050-50.2.04
+   Wollesen B, 2016, NEUROSCIENCE, V318, P166, DOI 10.1016/j.neuroscience.2016.01.031
+NR 40
+TC 12
+Z9 14
+U1 3
+U2 44
+PU ELSEVIER IRELAND LTD
+PI CLARE
+PA ELSEVIER HOUSE, BROOKVALE PLAZA, EAST PARK SHANNON, CO, CLARE, 00000,
+   IRELAND
+SN 0966-6362
+EI 1879-2219
+J9 GAIT POSTURE
+JI Gait Posture
+PD FEB
+PY 2022
+VL 92
+BP 230
+EP 235
+DI 10.1016/j.gaitpost.2021.11.031
+PG 6
+WC Neurosciences; Orthopedics; Sport Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED); Social Science Citation Index (SSCI)
+SC Neurosciences & Neurology; Orthopedics; Sport Sciences
+GA 0V1BC
+UT WOS:000788079500022
+PM 34875466
+OA hybrid
+DA 2025-08-08
+ER
+
+PT J
+AU Gascón, A
+   Marco, A
+   Buldain, D
+   Alfaro-Santafé, J
+   Alfaro-Santafé, JV
+   Gómez-Bernal, A
+   Casas, R
+AF Gascon, Alberto
+   Marco, Alvaro
+   Buldain, David
+   Alfaro-Santafe, Javier
+   Alfaro-Santafe, Jose Victor
+   Gomez-Bernal, Antonio
+   Casas, Roberto
+TI A Diagnostic and Performance System for Soccer: Technical Design and
+   Development
+SO SPORTS
+LA English
+DT Article
+DE wearable technology; machine learning algorithms; inertial sensors;
+   soccer biomechanics; foot kinematics
+ID MOTION CAPTURE; GAIT ANALYSIS
+AB This study presents a novel system for diagnosing and evaluating soccer performance using wearable inertial sensors integrated into players' insoles. Designed to meet the needs of professional podiatrists and sports practitioners, the system focuses on three key soccer-related movements: passing, shooting, and changes of direction (CoDs). The system leverages low-power IMU sensors, Bluetooth Low Energy (BLE) communication, and a cloud-based architecture to enable real-time data analysis and performance feedback. Data were collected from nine professional players from the SD Huesca women's team during controlled tests, and bespoke algorithms were developed to process kinematic data for precise event detection. Results indicate high accuracy rates for detecting ball-striking events and CoDs, with improvements in algorithm performance achieved through adaptive thresholds and ensemble neural network models. Compared to existing systems, this approach significantly reduces costs and enhances practicality by minimizing the number of sensors required while ensuring real-time evaluation capabilities. However, the study is limited by a small sample size, which restricts generalizability. Future research will aim to expand the dataset, include diverse sports, and integrate additional sensors for broader applications. This system offers a valuable tool for injury prevention, player rehabilitation, and performance optimization in professional soccer, bridging technical advancements with practical applications in sports science.
+C1 [Gascon, Alberto; Marco, Alvaro; Buldain, David; Casas, Roberto] Univ Zaragoza, Aragon Inst Engn Res, Zaragoza 50018, Spain.
+   [Marco, Alvaro] Ctr Univ Def, Acad Gen Mil, Zaragoza 50090, Spain.
+   [Alfaro-Santafe, Javier; Alfaro-Santafe, Jose Victor; Gomez-Bernal, Antonio] Podoact Res Dept, Cuarte 22197, Spain.
+   [Alfaro-Santafe, Javier] Spanish Natl Football Team, Madrid 28036, Spain.
+   [Alfaro-Santafe, Jose Victor] Real Madrid CF, Madrid 28036, Spain.
+   [Gomez-Bernal, Antonio] SD Huesca, Huesca 22004, Spain.
+C3 University of Zaragoza
+RP Marco, A (corresponding author), Univ Zaragoza, Aragon Inst Engn Res, Zaragoza 50018, Spain.; Marco, A (corresponding author), Ctr Univ Def, Acad Gen Mil, Zaragoza 50090, Spain.
+EM algaroche@unizar.es; amarco@unizar.es; buldain@unizar.es;
+   javieralfaro@podoactiva.com; victoralfaro@podoactiva.com;
+   antoniogomez@podoactiva.com; rcasas@unizar.es
+RI Marco, Alvaro/F-8298-2016; Casas, Roberto/F-7000-2016; Gómez-Bernal,
+   Antonio/V-6579-2019
+OI Marco, Alvaro/0000-0002-7396-7840; Gomez-Bernal,
+   Antonio/0000-0003-4005-9835; Casas, Roberto/0000-0001-5316-8171; Gascon
+   Roche, Alberto/0000-0003-2935-1819
+FU Spanish Ministry of Science and Inovation; Government of Aragon
+   [T27_23R];  [PID2020-116011RB-C22];  [RTC2019-007016-1]
+FX This research was funded by Spanish Ministry of Science and Inovation
+   (Grant Number: PID2020-116011RB-C22 and RTC2019-007016-1) and by
+   Government of Aragon (Grant Number: T27_23R).
+CR Bastiaansen BJC, 2024, SPORTS ENG, V27, DOI 10.1007/s12283-024-00458-4
+   Bastiaansen BJC, 2022, SPORT BIOMECH, DOI 10.1080/14763141.2022.2051596
+   bosch-sensortec, Bosch Sensortec Inertial Measurement Unit: BMI160
+   Camomilla V, 2018, SENSORS-BASEL, V18, DOI 10.3390/s18030873
+   Cintia P, 2015, PROCEEDINGS OF THE 2015 IEEE INTERNATIONAL CONFERENCE ON DATA SCIENCE AND ADVANCED ANALYTICS (IEEE DSAA 2015), P392
+   Crea S, 2014, SENSORS-BASEL, V14, P1073, DOI 10.3390/s140101073
+   Cuperman R, 2022, SENSORS-BASEL, V22, DOI 10.3390/s22041347
+   Dorschky E, 2015, ISWC 2015: PROCEEDINGS OF THE 2015 ACM INTERNATIONAL SYMPOSIUM ON WEARABLE COMPUTERS, P109, DOI 10.1145/2802083.2808389
+   EMQ Technologies Inc, EMQX
+   Ferraz A, 2023, FRONT SPORTS ACT LIV, V5, DOI 10.3389/fspor.2023.1284086
+   Fong DTP, 2010, SENSORS-BASEL, V10, P11556, DOI 10.3390/s101211556
+   Giggins OM, 2014, J NEUROENG REHABIL, V11, DOI 10.1186/1743-0003-11-158
+   Hua R, 2019, 2019 IEEE HEALTHCARE INNOVATIONS AND POINT OF CARE TECHNOLOGIES (HI-POCT), P87, DOI [10.1109/HI-POCT45284.2019.8962654, 10.1109/hi-poct45284.2019.8962654]
+   Kim W, 2016, I C INF COMM TECH CO, P1207, DOI 10.1109/ICTC.2016.7763408
+   Konefal M, 2018, INT J PERF ANAL SPOR, V18, P568, DOI 10.1080/24748668.2018.1501991
+   Macronix International Co. Ltd., MX25R6435F-64Mb Ultra-Low Power Serial NOR Flash Memory
+   McKeon PO, 2015, BRIT J SPORT MED, V49, DOI 10.1136/bjsports-2013-092690
+   Milosevic B, 2020, BIOMED ENG ONLINE, V19, DOI 10.1186/s12938-020-00762-7
+   Peng M, 2020, IEEE INT CONF COMMUN, P1202, DOI [10.1109/ICCC49849.2020.9238862, 10.1109/iccc49849.2020.9238862]
+   Pfister Alexandra, 2014, Journal of Medical Engineering & Technology, V38, P274, DOI 10.3109/03091902.2014.909540
+   Pillitteri G, 2023, J FUNCT MORPHOL KIN, V8, DOI 10.3390/jfmk8010022
+   Robinhood Markets Inc., Faust-Python Stream Processing
+   Schuldhaus D., 2015, P 21 ACM SIGKDD C KN, P1
+   Schuldhaus D, 2016, IEEE INT SYM WRBL CO, P80, DOI 10.1145/2971763.2971772
+   Shahar N., 2020, Journal of Physics: Conference Series, V1529, DOI 10.1088/1742-6596/1529/2/022015
+   Shull PB, 2014, GAIT POSTURE, V40, P11, DOI 10.1016/j.gaitpost.2014.03.189
+   Silicon Labs EFR32BG22 Based Modules, Series, V2
+   st, ST Microelectronics-STM32 Nucleo-64 Boards Data Brief
+   Stoeve M, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21093071
+   Tao WJ, 2012, SENSORS-BASEL, V12, P2255, DOI 10.3390/s120202255
+   TDK, InvenSense MPU-6050-Six-Axis (Gyro + Accelerometer) MEMS MotionTracking™ Devices
+   The Apache Software Foundation, Apache Kafka
+   The Apache Software Foundation, Apache Cassandra
+   tiangolo, @tiangolo FastAPI
+   Torres-Ronda L, 2022, SPORTS MED-OPEN, V8, DOI 10.1186/s40798-022-00408-z
+   Valter DS., 2006, INT J PERF ANAL SPOR, V6, P108, DOI DOI 10.1080/24748668.2006.11868359
+   van der Kruk E, 2018, EUR J SPORT SCI, V18, P806, DOI 10.1080/17461391.2018.1463397
+   Washabaugh EP, 2017, GAIT POSTURE, V55, P87, DOI 10.1016/j.gaitpost.2017.04.013
+   Wilmes E, 2020, SENSORS-BASEL, V20, DOI 10.3390/s20092527
+   Wu HJ, 2020, Arxiv, DOI arXiv:2006.00823
+   Zhou B, 2016, IEEE INT SYM WRBL CO, P64, DOI 10.1145/2971763.2971784
+NR 41
+TC 0
+Z9 0
+U1 4
+U2 4
+PU MDPI
+PI BASEL
+PA MDPI AG, Grosspeteranlage 5, CH-4052 BASEL, SWITZERLAND
+EI 2075-4663
+J9 SPORTS
+JI Sports
+PD JAN
+PY 2025
+VL 13
+IS 1
+AR 10
+DI 10.3390/sports13010010
+PG 20
+WC Sport Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Sport Sciences
+GA T5K9S
+UT WOS:001405402900001
+PM 39852606
+OA gold
+DA 2025-08-08
+ER
+
+PT J
+AU Wang, X
+   Guo, YQ
+AF Wang, Xin
+   Guo, Yingqing
+TI The intelligent football players' motion recognition system based on
+   convolutional neural network and big data
+SO HELIYON
+LA English
+DT Article
+DE Deep learning; Intelligent image processing; Functional strength
+   training; Convolutional neural network; BiLSTM
+AB This article focuses on evaluating the efficacy of intelligent image processing techniques using deep learning algorithms in the context of football, to present pragmatic solutions for enhancing the functional strength training of football players. The article commences by delving into the prevailing research landscape concerning image recognition in football. It then embarks on a comprehensive examination of the prevailing landscape in soccer image recognition research. Subsequently, a novel soccer image classification model is meticulously crafted through the fusion of Space-Time Graph Neural Network (STGNN) and Bi-directional Long Short-Term Memory (BiLSTM). The devised model introduces the potency of STGNN to extract spatial features from sequences of images, adeptly harnessing spatial information through judiciously integrated graph convolutional layers. These layers are further bolstered by the infusion of graph attention modules and channel attention modules, working in tandem to amplify salient information within distinct channels. Concurrently, the temporal dimension is adroitly addressed by the incorporation of BiLSTM, effectively capturing the temporal dynamics inherent in image sequences. Rigorous simulation analyses are conducted to gauge the prowess of this model. The empirical outcomes resoundingly affirm the potency of the proposed deep hybrid attention network model in the realm of soccer image processing tasks. In the arena of action recognition and classification, this model emerges as a paragon of performance enhancement. Impressively, the model notched an accuracy of 94.34 %, precision of 92.35 %, recall of 90.44 %, and F1-score of 89.22 %. Further scrutiny of the model's image recognition capabilities unveils its proficiency in extracting comprehensive features and maintaining stable recognition performance when applied to football images. Consequently, the football intelligent image processing model based on deep hybrid attention networks, as formulated within this article, attains high recognition accuracy and demonstrates consistent recognition performance. These findings offer invaluable insights for injury prevention and personalized skill enhancement in the training of football players.
+C1 [Wang, Xin] Qilu Univ Technol, Shandong Acad Sci, Coll Phys Educ & Mus, Jinan 250353, Peoples R China.
+   [Guo, Yingqing] China Inst Sport Sci, Beijing 100061, Peoples R China.
+C3 Qilu University of Technology; China Institute of Sport Science
+RP Guo, YQ (corresponding author), China Inst Sport Sci, Beijing 100061, Peoples R China.
+EM 369012381@qq.com; 1274611020@qq.com
+CR Adem K, 2023, MULTIMED TOOLS APPL, V82, P12577, DOI 10.1007/s11042-022-13925-6
+   Afsar MM, 2023, IEEE ACCESS, V11, P12460, DOI 10.1109/ACCESS.2023.3239692
+   An Q, 2023, APPL SCI-BASEL, V13, DOI 10.3390/app131910814
+   Baz I, 2019, IEEE ACCESS, V7, P76376, DOI 10.1109/ACCESS.2019.2921994
+   Bjerge K, 2022, REMOTE SENS ECOL CON, V8, P315, DOI 10.1002/rse2.245
+   Cao Y., 2019, J. Artif. Intell. Syst, V1, DOI 10.33969/ais.2019.11006
+   Chen YT, 2021, MULTIMED TOOLS APPL, V80, P4237, DOI 10.1007/s11042-020-09887-2
+   Chen Z, 2022, IEEE T INSTRUM MEAS, V71, DOI 10.1109/TIM.2022.3197804
+   Chidambaram S, 2022, SENSORS-BASEL, V22, DOI 10.3390/s22186920
+   Choi DH, 2023, LAB CHIP, V23, P475, DOI 10.1039/d2lc00983h
+   Christilda AJ, 2023, COMPUT ELECTR ENG, V110, DOI 10.1016/j.compeleceng.2023.108897
+   Chughtai JUR, 2022, IEEE ACCESS, V10, P98127, DOI 10.1109/ACCESS.2022.3206384
+   Cust EE, 2019, J SPORT SCI, V37, P568, DOI 10.1080/02640414.2018.1521769
+   Dan J, 2022, CLUSTER COMPUT, V25, P727, DOI 10.1007/s10586-021-03469-z
+   Dhiman G, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su14031447
+   Fan TK, 2020, INT J DATA WAREHOUS, V16, P34, DOI 10.4018/IJDWM.2020040103
+   Fasihi L, 2022, SCI REP-UK, V12, DOI 10.1038/s41598-022-23184-y
+   Higaki T, 2019, JPN J RADIOL, V37, P73, DOI 10.1007/s11604-018-0796-2
+   Imran HA, 2022, IEEE SENSOR LETT, V6, DOI 10.1109/LSENS.2022.3197396
+   Jin GY, 2022, FUTURE GENER COMP SY, V126, P70, DOI 10.1016/j.future.2021.07.012
+   Kline TL, 2017, J DIGIT IMAGING, V30, P442, DOI 10.1007/s10278-017-9978-1
+   Krishnaraj N, 2020, J REAL-TIME IMAGE PR, V17, P2097, DOI 10.1007/s11554-019-00879-6
+   Kumar TA, 2022, ELECTRONICS-SWITZ, V11, DOI 10.3390/electronics11060904
+   Le Noury P, 2022, SPORTS MED, V52, P1473, DOI 10.1007/s40279-022-01669-0
+   Lee J.M., 2022, Journal of Logistics, Informatics and Service Science, V9, P1
+   Lin CS, 2018, APPL SCI-BASEL, V8, DOI 10.3390/app8091542
+   Liu PZ, 2017, IEEE T IMAGE PROCESS, V26, P5706, DOI 10.1109/TIP.2017.2736343
+   Liu TS, 2022, NEUROCOMPUTING, V491, P217, DOI 10.1016/j.neucom.2022.03.066
+   Mei Z, 2023, J TEST EVAL, V51, P189, DOI 10.1520/JTE20210469
+   Meng LS, 2023, NEURAL COMPUT APPL, V35, P14627, DOI 10.1007/s00521-021-06151-y
+   Pastel S, 2023, VIRTUAL REAL-LONDON, V27, P523, DOI 10.1007/s10055-022-00679-7
+   Rajalingam B., 2018, INT J CHEMTECH RES, V11, P160, DOI DOI 10.20902/IJCTR.2018.110621
+   Ren H, 2023, NEURAL COMPUT APPL, V35, P4201, DOI 10.1007/s00521-022-07077-9
+   Ross NS, 2023, IEEE SENS J, V23, P13629, DOI 10.1109/JSEN.2023.3269529
+   Sharma A, 2023, SUSTAINABILITY-BASEL, V15, DOI 10.3390/su151511893
+   Tang SY, 2023, IEEE J BIOMED HEALTH, V27, P2071, DOI 10.1109/JBHI.2023.3236888
+   Venkatachalam K, 2022, MOBILE NETW APPL, V27, P1060, DOI 10.1007/s11036-021-01861-y
+   Wozniak M, 2023, FUTURE GENER COMP SY, V141, P489, DOI 10.1016/j.future.2022.12.004
+   Ye SY, 2025, PSYCHOL REP, V128, P2092, DOI 10.1177/00332941231172707
+   Ye SY, 2023, MANAGE DECIS, V61, P77, DOI 10.1108/MD-09-2021-1166
+   Yuan LJ, 2022, FRONT PSYCHOL, V13, DOI 10.3389/fpsyg.2022.843428
+NR 41
+TC 4
+Z9 4
+U1 3
+U2 17
+PU CELL PRESS
+PI CAMBRIDGE
+PA 50 HAMPSHIRE ST, FLOOR 5, CAMBRIDGE, MA 02139 USA
+EI 2405-8440
+J9 HELIYON
+JI Heliyon
+PD NOV
+PY 2023
+VL 9
+IS 11
+AR e22316
+DI 10.1016/j.heliyon.2023.e22316
+EA NOV 2023
+PG 15
+WC Multidisciplinary Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Science & Technology - Other Topics
+GA AW8Z9
+UT WOS:001121591800001
+PM 38053884
+OA Green Published, gold
+DA 2025-08-08
+ER
+
+PT J
+AU Huang, C
+   Jiang, L
+AF Huang, Chen
+   Jiang, Lei
+TI RETRACTED: Data monitoring and sports injury prediction model based on
+   embedded system and machine learning algorithm (Retracted article. See
+   vol. 106, 2024)
+SO MICROPROCESSORS AND MICROSYSTEMS
+LA English
+DT Article; Retracted Publication
+DE Sports injury prediction; Field programmable gate array (FPGA);
+   Artificial Neural Network (ANN)
+AB Managing sports performance is very important in the sports industry. Performance, the executives, centers on boosting competitor execution and decreasing the danger of injury. Several factors contribute to these goals, including player health, emotional status, exercise load and physical intensity requirements. Generally speaking, injury prediction is an essential component of injury prevention, and successful identification of injury prediction is a primary indicator for effective prevention. The proposed Artificial Neural Network (ANN) objective is to develop and use early-doing ability and exercise load data to validate a hierarchical machine learning prediction system with accurate detection of player injuries. The physical and workload that requires detection of this early personalized damage can be avoided with specific help. The framework is used to test 21 soccer players? sports information from various sources, including gathered and inside burden information, outside burden information, and review information. The entirety of this information is fused into the proposed framework to improve the exactness of harm expectation. This calculation distinguishes competitors in danger of injury, with their early intervention available.
+C1 [Huang, Chen] Jiangsu Univ, Sch Automot & Traff Engn, Zhenjiang 212013, Jiangsu, Peoples R China.
+   [Jiang, Lei] Cent South Univ, Dept Phys Educ, Changsha 410083, Hunan, Peoples R China.
+C3 Jiangsu University; Central South University
+RP Jiang, L (corresponding author), Cent South Univ, Dept Phys Educ, Changsha 410083, Hunan, Peoples R China.
+EM huangchen@ujs.edu.cn; jiangyangdadao81@163.com
+CR Anuradha Jayasankar, 2020, IOT ENABLED CANC PRE
+   Apostolou K, 2019, INT CONF INFORM INTE, P469, DOI 10.1109/iisa.2019.8900754
+   Bernety HM, 2018, IEEE ACCESS, V6, P75124, DOI 10.1109/ACCESS.2018.2882768
+   Couceiro R, 2016, 2016 3RD IEEE EMBS INTERNATIONAL CONFERENCE ON BIOMEDICAL AND HEALTH INFORMATICS, P434, DOI 10.1109/BHI.2016.7455927
+   Dalipi F, 2015, 2015 6TH INTERNATIONAL CONFERENCE ON COMPUTING, COMMUNICATION AND NETWORKING TECHNOLOGIES (ICCCNT), P62
+   Falcone M, 2013, INT CONF ACOUST SPEE, P7577, DOI 10.1109/ICASSP.2013.6639136
+   Hu jing, 2020, SPORTS IMAGE DETECTI
+   jan Wang, 2020, RES RECOGNIZING ICE
+   Landset S, 2017, 2017 IEEE 18TH INTERNATIONAL CONFERENCE ON INFORMATION REUSE AND INTEGRATION (IEEE IRI 2017), P366, DOI 10.1109/IRI.2017.86
+   Louis A, 2017, NEW HISP CULTUR LIT, P1
+   Ma HM, 2019, IEEE ACCESS, V7, P118839, DOI 10.1109/ACCESS.2019.2936945
+   Naglah A, 2018, IEEE INT SYMP SIGNAL, P459, DOI 10.1109/ISSPIT.2018.8642739
+   Piergiovanni AJ, 2019, IEEE COMPUT SOC CONF, P2431, DOI 10.1109/CVPRW.2019.00298
+   Sun W., 2017, 2017 INT C APPL SYST, P99, DOI [10.1109/ICASI.2017.7988356, DOI 10.1109/ICASI.2017.7988356]
+   Takizawa K, 2017, 2017 IEEE LIFE SCIENCES CONFERENCE (LSC), P178, DOI 10.1109/LSC.2017.8268172
+   Wiik T., 2019, INT WORK CONTENT MUL, P1, DOI [DOI 10.1109/CBMI.2019.8877406, 10.1109/CBMI.2019.8877406, DOI 10.1109/cbmi.2019.8877406]
+   Zhu HY, 2020, MICROPROCESS MICROSY, V79, DOI 10.1016/j.micpro.2020.103322
+NR 17
+TC 20
+Z9 20
+U1 0
+U2 24
+PU ELSEVIER
+PI AMSTERDAM
+PA RADARWEG 29, 1043 NX AMSTERDAM, NETHERLANDS
+SN 0141-9331
+EI 1872-9436
+J9 MICROPROCESS MICROSY
+JI Microprocess. Microsyst.
+PD MAR
+PY 2021
+VL 81
+AR 103654
+DI 10.1016/j.micpro.2020.103654
+PG 6
+WC Computer Science, Hardware & Architecture; Computer Science, Theory &
+   Methods; Engineering, Electrical & Electronic
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Computer Science; Engineering
+GA RY2ZP
+UT WOS:000647785700009
+DA 2025-08-08
+ER
+
+PT J
+AU Wu, SJ
+   Zhao, W
+   Ji, SB
+AF Wu, Shaoju
+   Zhao, Wei
+   Ji, Songbai
+TI Real-time dynamic simulation for highly accurate spatiotemporal brain
+   deformation from impact
+SO COMPUTER METHODS IN APPLIED MECHANICS AND ENGINEERING
+LA English
+DT Article
+DE Dynamic simulation; Transformer neural network; Convolutional neural
+   network; Concussion; Traumatic brain injury; Worcester Head Injury Model
+ID MAXIMUM PRINCIPAL STRAIN; RESPONSES; SPORTS; MODELS; ATLAS
+AB Real-time dynamic simulation remains a significant challenge for spatiotemporal data of high dimension and resolution. In this study, we establish a transformer neural network (TNN) originally developed for natural language processing and a separate convolutional neural network (CNN) to estimate five-dimensional (5D) spatiotemporal brain-skull relative displacement resulting from impact (isotropic spatial resolution of 4 mm with temporal resolution of 1 ms). Sequential training is applied to train (N = 5184 samples) the two neural networks for estimating the complete 5D displacement across a temporal duration of 60 ms. We find that TNN slightly but consistently outperforms CNN in accuracy for both displacement and the resulting voxel-wise four-dimensional (4D) maximum principal strain (e.g., root mean squared error (RMSE) of similar to 1.0% vs. similar to 1.6%, with coefficient of determination, R-2 > 0.99 vs. > 0.98, respectively, and normalized RMSE (NRMSE) at peak displacement of 2%-3%, based on an independent testing dataset; N = 314). Their accuracies are similar for a range of real-world impacts drawn from various published sources (dummy, helmet, football, soccer, and car crash; average RMSE/NRMSE of similar to 0.3 mm/similar to 4%-5% and average R-2 of -0.98 at peak displacement). Accuracy in strain rate is also illustrated in one case (NRMSE of 7.8% and of 0.91). Sequential training is effective for allowing instantaneous estimation of 5D displacement with high accuracy, although TNN poses a heavier computational burden in training. This work enables efficient characterization of the intrinsically dynamic brain strain in impact critical for downstream multiscale axonal injury model simulation. This is also the first application of TNN in biomechanics and biomedical engineering, which offers important insight into how real-time dynamic simulations can be achieved across diverse engineering fields. (C) 2022 Elsevier B.V. All rights reserved.
+C1 [Wu, Shaoju; Zhao, Wei; Ji, Songbai] Worcester Polytech Inst, Dept Biomed Engn, 60 Prescott St, Worcester, MA 01605 USA.
+   [Ji, Songbai] Worcester Polytech Inst, Dept Mech Engn, Worcester, MA 01605 USA.
+C3 Worcester Polytechnic Institute; Worcester Polytechnic Institute
+RP Ji, SB (corresponding author), Worcester Polytech Inst, Dept Biomed Engn, 60 Prescott St, Worcester, MA 01605 USA.
+EM sji@wpi.edu
+RI WU, SHAOJU/S-1930-2019
+OI Ji, Songbai/0000-0002-2886-5781; Wu, Shaoju/0000-0002-3080-5921
+FU NIH [R01 NS092853]; NSF [2114697]; Div Of Civil, Mechanical, & Manufact
+   Inn; Directorate For Engineering [2114697] Funding Source: National
+   Science Foundation
+FX Funding is provided by the NIH Grant R01 NS092853 and the NSF award
+   under grant No. 2114697.
+CR ABAQUS INC, 2016, ABAQUS ONL DOC
+   Abnar S, 2020, Quantifying attention flow in transformers
+   Aviles AI, 2017, IEEE T HAPTICS, V10, P431, DOI 10.1109/TOH.2016.2640289
+   Bar-Kochba E, 2016, SCI REP-UK, V6, DOI 10.1038/srep30550
+   Bartsch A., 2019, P IRCOBI C 2019, P619
+   Bian KW, 2020, BIOMECH MODEL MECHAN, V19, P2323, DOI 10.1007/s10237-020-01341-4
+   Carion N, 2020, Img Proc Comp Vis Re, V12346, P213, DOI 10.1007/978-3-030-58452-8_13
+   Caruana R, 2001, ADV NEUR IN, V13, P402
+   Choy C, 2019, PROC CVPR IEEE, P3070, DOI 10.1109/CVPR.2019.00319
+   Clark DP, 2019, PROC SPIE, V10948, DOI 10.1117/12.2512816
+   Davidson G., 2020, P IEEECVF C COMPUTER, P9279, DOI 10.1109/CVPR42600.2020.00930
+   Dosovitskiy A., 2021, P INT C LEARN REPR V
+   Fu YB, 2021, MED IMAGE ANAL, V67, DOI 10.1016/j.media.2020.101845
+   Funke I, 2019, LECT NOTES COMPUT SC, V11768, P467, DOI 10.1007/978-3-030-32254-0_52
+   Gabler LF, 2019, ANN BIOMED ENG, V47, P1971, DOI 10.1007/s10439-018-02179-9
+   Gao C, 2018, LECT NOTES COMPUT SC, V11041, P118, DOI 10.1007/978-3-030-01201-4_14
+   Gao Y., 2021, ARXIV210305940, DOI [10.1109/ACCESS.2017, DOI 10.1109/ACCESS.2017]
+   Gessert N, 2020, MED IMAGE ANAL, V64, DOI 10.1016/j.media.2020.101730
+   Ghazi K, 2021, J NEUROTRAUM, V38, P1023, DOI 10.1089/neu.2020.7281
+   Guo M.-H., 2021, ARXIV PREPRINT ARXIV
+   Han S, 2021, COMPUT METHOD APPL M, V373, DOI 10.1016/j.cma.2020.113480
+   Hernandez F, 2015, ANN BIOMED ENG, V43, P1918, DOI 10.1007/s10439-014-1212-4
+   Hernandez Q, 2021, COMPUT METHOD APPL M, V379, DOI 10.1016/j.cma.2021.113763
+   Holcomb JM, 2021, J NEUROTRAUM, V38, P2763, DOI 10.1089/neu.2020.7580
+   Ji SB, 2022, COMPUT METH PROG BIO, V213, DOI 10.1016/j.cmpb.2021.106528
+   Ji SB, 2015, ANN BIOMED ENG, V43, P1877, DOI 10.1007/s10439-014-1193-3
+   Ji SB, 2015, J NEUROTRAUM, V32, P441, DOI 10.1089/neu.2013.3268
+   Ji SB, 2014, BIOMECH MODEL MECHAN, V13, P1121, DOI 10.1007/s10237-014-0562-z
+   Ji SB, 2014, ANN BIOMED ENG, V42, P11, DOI 10.1007/s10439-013-0907-2
+   Johnson VE, 2013, EXP NEUROL, V246, P35, DOI 10.1016/j.expneurol.2012.01.013
+   Khan S., 2021, ARXIV PREPR ARXIV210
+   Knutsen Andrew K, 2020, Brain Multiphys, V1, DOI 10.1016/j.brain.2020.100015
+   Kohar CP, 2021, COMPUT METHOD APPL M, V385, DOI 10.1016/j.cma.2021.114008
+   Korn G.A, 2007, ADV DYNAMIC SYSTEM S
+   Lee H, 2019, NAT BIOMED ENG, V3, P173, DOI 10.1038/s41551-018-0324-9
+   Li XR, 2020, BEHAV RES METHODS, V52, P2657, DOI 10.3758/s13428-020-01360-0
+   Liu LYF, 2020, STAT-US, V9, DOI 10.1002/sta4.290
+   Lu YC, 2019, ANN BIOMED ENG, V47, P1923, DOI 10.1007/s10439-019-02226-z
+   Mao HJ, 2013, J BIOMECH ENG-T ASME, V135, DOI 10.1115/1.4025101
+   Marinkovic D, 2019, APPL SCI-BASEL, V9, DOI 10.3390/app9142775
+   McAllister TW, 2012, ANN BIOMED ENG, V40, P127, DOI 10.1007/s10439-011-0402-6
+   Meister F, 2020, COMPUT METHOD APPL M, V358, DOI 10.1016/j.cma.2019.112628
+   Mendizabal A, 2020, MED IMAGE ANAL, V59, DOI 10.1016/j.media.2019.101569
+   Miller LE, 2021, ANN BIOMED ENG, V49, P1083, DOI 10.1007/s10439-020-02685-9
+   Miller LE, 2018, J BIOMECH ENG-T ASME, V140, DOI 10.1115/1.4039165
+   Miller LE, 2016, BIOMECH MODEL MECHAN, V15, P1201, DOI 10.1007/s10237-015-0754-1
+   Mojahed A, 2020, J BIOMECH ENG-T ASME, V142, DOI 10.1115/1.4046503
+   Montanino A., 2021, Brain Multiphys, V2, DOI [DOI 10.1016/J.BRAIN.2021.100027, 10.1016/j.brain.2021.100027]
+   Morrison B III, 2011, ANNU REV BIOMED ENG, V13, P91, DOI 10.1146/annurev-bioeng-071910-124706
+   Myronenko A., 2019, INT MICCAI BRAINL WO, P82, DOI DOI 10.1007/978-3-030-46643-5_8
+   Oh K, 2019, SCI REP-UK, V9, DOI 10.1038/s41598-019-54548-6
+   Parish EJ, 2020, COMPUT METHOD APPL M, V365, DOI 10.1016/j.cma.2020.112990
+   Pascanu R., 2012, 30 INT C MACH LEARN, P2347
+   Paszke A, 2019, ADV NEUR IN, V32
+   Pigou L, 2018, INT J COMPUT VISION, V126, P430, DOI 10.1007/s11263-016-0957-7
+   Ponti EM, 2019, COMPUT LINGUIST, V45, P559, DOI [10.1162/coli_a_00357, 10.1162/COLI_a_00357]
+   Rowson S, 2012, ANN BIOMED ENG, V40, P1, DOI 10.1007/s10439-011-0392-4
+   Rowson S, 2011, J APPL BIOMECH, V27, P8, DOI 10.1123/jab.27.1.8
+   Sanchez EJ, 2019, CLIN BIOMECH, V64, P82, DOI 10.1016/j.clinbiomech.2018.02.019
+   SHUCK LZ, 1972, J BASIC ENG-T ASME, V94, P905, DOI 10.1115/1.3425588
+   Takhounts EG, 2008, STAPP CAR C, V52, P1
+   Touvron H., 2020, arXiv
+   van Noord N, 2017, PATTERN RECOGN, V61, P583, DOI 10.1016/j.patcog.2016.06.005
+   Vaswani A, 2017, ADV NEUR IN, V30
+   Wang BB, 2021, APPL SCI-BASEL, V11, DOI 10.3390/app11125570
+   Wang T, 2021, ANN BIOMED ENG, V49, P3189, DOI 10.1007/s10439-021-02868-y
+   Wang W, 2021, ARXIV PREPR ARXIV210
+   Wu LC, 2017, SCI REP-UK, V7, DOI [10.1038/s41598-017-17864-3, 10.1038/s41598-018-30490-x]
+   Wu S., 2021, STAPP CAR CRASH J, V65
+   Wu SJ, 2020, BIOMECH MODEL MECHAN, V19, P927, DOI 10.1007/s10237-019-01261-y
+   Wu SJ, 2019, SCI REP-UK, V9, DOI 10.1038/s41598-019-53551-1
+   Yang KH, 2018, BASIC FINITE ELEMENT METHOD AS APPLIED TO INJURY BIOMECHANICS, P1
+   Yang King H, 2006, Stapp Car Crash J, V50, P429
+   Zhang XT, 2019, NAT COMMUN, V10, DOI 10.1038/s41467-019-12759-5
+   Zhao W., MILITARY MED RES, P1, DOI [10.1007/s10439, DOI 10.1007/S10439]
+   Zhao W, 2020, ANN BIOMED ENG, V48, P1661, DOI 10.1007/s10439-020-02496-y
+   Zhao W, 2019, J NEUROTRAUM, V36, P250, DOI 10.1089/neu.2018.5634
+   Zhao W, 2017, ANN BIOMED ENG, V45, P2437, DOI 10.1007/s10439-017-1888-3
+   Zhao W, 2017, BIOMECH MODEL MECHAN, V16, P449, DOI 10.1007/s10237-016-0829-7
+   Zhao W, 2016, J NEUROTRAUM, V33, P1834, DOI 10.1089/neu.2015.4239
+   Zhu Xizhou, 2021, ICLR, DOI 10.48550/arXiv.2010.04159
+NR 81
+TC 23
+Z9 25
+U1 2
+U2 24
+PU ELSEVIER SCIENCE SA
+PI LAUSANNE
+PA PO BOX 564, 1001 LAUSANNE, SWITZERLAND
+SN 0045-7825
+EI 1879-2138
+J9 COMPUT METHOD APPL M
+JI Comput. Meth. Appl. Mech. Eng.
+PD MAY 1
+PY 2022
+VL 394
+AR 114913
+DI 10.1016/j.cma.2022.114913
+EA APR 2022
+PG 22
+WC Engineering, Multidisciplinary; Mathematics, Interdisciplinary
+   Applications; Mechanics
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Engineering; Mathematics; Mechanics
+GA 1W7KT
+UT WOS:000806950500001
+PM 35572209
+OA Green Accepted
+DA 2025-08-08
+ER
+
+PT J
+AU Awan, MJ
+   Rahim, MSM
+   Salim, N
+   Mohammed, MA
+   Garcia-Zapirain, B
+   Abdulkareem, KH
+AF Javed Awan, Mazhar
+   Mohd Rahim, Mohd Shafry
+   Salim, Naomie
+   Mohammed, Mazin Abed
+   Garcia-Zapirain, Begonya
+   Abdulkareem, Karrar Hameed
+TI Efficient Detection of Knee Anterior Cruciate Ligament from Magnetic
+   Resonance Imaging Using Deep Learning Approach
+SO DIAGNOSTICS
+LA English
+DT Article
+DE anterior cruciate ligament; healthcare; knee injury; artificial
+   intelligence; convolutional neural network; MRI; detection;
+   classification; residual network; augmentation
+ID INJURY; CLASSIFICATION; DIAGNOSIS; TEARS
+AB The most commonly injured ligament in the human body is an anterior cruciate ligament (ACL). ACL injury is standard among the football, basketball and soccer players. The study aims to detect anterior cruciate ligament injury in an early stage via efficient and thorough automatic magnetic resonance imaging without involving radiologists, through a deep learning method. The proposed approach in this paper used a customized 14 layers ResNet-14 architecture of convolutional neural network (CNN) with six different directions by using class balancing and data augmentation. The performance was evaluated using accuracy, sensitivity, specificity, precision and F1 score of our customized ResNet-14 deep learning architecture with hybrid class balancing and real-time data augmentation after 5-fold cross-validation, with results of 0.920%, 0.916%, 0.946%, 0.916% and 0.923%, respectively. For our proposed ResNet-14 CNN the average area under curves (AUCs) for healthy tear, partial tear and fully ruptured tear had results of 0.980%, 0.970%, and 0.999%, respectively. The proposing diagnostic results indicated that our model could be used to detect automatically and evaluate ACL injuries in athletes using the proposed deep-learning approach.
+C1 [Javed Awan, Mazhar; Mohd Rahim, Mohd Shafry; Salim, Naomie] Univ Teknol Malaysia UTM, Sch Comp, Fac Engn, Johor Baharu 81310, Malaysia.
+   [Javed Awan, Mazhar] Univ Management & Technol, Dept Software Engn, Lahore 54770, Pakistan.
+   [Mohammed, Mazin Abed] Univ Anbar, Coll Comp Sci & Informat Technol, 11 Ramadi, Anbar 31001, Iraq.
+   [Garcia-Zapirain, Begonya] Univ Deusto, eVIDA Lab, Bilbao 48007, Spain.
+   [Abdulkareem, Karrar Hameed] Al Muthanna Univ, Coll Agr, Samawah 66001, Iraq.
+C3 Universiti Teknologi Malaysia; University of Management & Technology
+   (UMT); University of Anbar; University of Deusto; Al-Muthanna University
+RP Awan, MJ (corresponding author), Univ Teknol Malaysia UTM, Sch Comp, Fac Engn, Johor Baharu 81310, Malaysia.; Awan, MJ (corresponding author), Univ Management & Technol, Dept Software Engn, Lahore 54770, Pakistan.; Garcia-Zapirain, B (corresponding author), Univ Deusto, eVIDA Lab, Bilbao 48007, Spain.
+EM awan1982@graduate.utm.my; shafry@utm.my; naomie@utm.my;
+   mazinalshujeary@uoanbar.edu.iq; mbgarciazapi@deusto.es;
+   khak9784@mu.edu.iq
+RI Garcia-Zapirain, Begona/L-5619-2014; Garcia-Zapirain,
+   Begonya/L-5619-2014; Hameed Abdulkareem, Karrar/V-1741-2017; Salim,
+   Naomie/O-3004-2013; Javed, Mazhar/ABB-9853-2020; Mohammed,
+   Mazin/E-3910-2018; Bin Mohd Rahim, Mohd/B-7552-2016; Abdulkareem, Karrar
+   Hameed/V-1741-2017
+OI Garcia-Zapirain, Begonya/0000-0002-9356-1186; Hameed Abdulkareem,
+   Karrar/0000-0001-7302-2049; javed, mazhar/0000-0003-3535-8005; Mohammed,
+   Mazin/0000-0001-9030-8102; 
+CR Abd Ghani MK, 2020, NEURAL COMPUT APPL, V32, P625, DOI 10.1007/s00521-018-3882-6
+   Afzal S, 2019, IEEE ACCESS, V7, P115528, DOI 10.1109/ACCESS.2019.2932786
+   Al-Waisy AS, 2023, SOFT COMPUT, V27, P2657, DOI 10.1007/s00500-020-05424-3
+   Ali Y, 2019, IEEE ACCESS, V7, P186108, DOI 10.1109/ACCESS.2019.2956020
+   [Anonymous], 2015, ACS SYM SER
+   Ashinsky BG, 2015, OSTEOARTHR CARTILAGE, V23, P1704, DOI 10.1016/j.joca.2015.05.028
+   Awan M.J., 2019, INT J ADV TRENDS COM, V8, P83, DOI [10.30534/ijatcse/2019/1381.62019, DOI 10.30534/IJATCSE/2019/1381.62019]
+   Bien N, 2018, PLOS MED, V15, DOI 10.1371/journal.pmed.1002699
+   Chang PD, 2019, J DIGIT IMAGING, V32, P980, DOI 10.1007/s10278-019-00193-4
+   Dachena C, 2019, APPL SCI-BASEL, V9, DOI 10.3390/app9153156
+   El-Sawy A, 2017, ADV INTELL SYST COMP, V533, P566, DOI 10.1007/978-3-319-48308-5_54
+   Hong SH, 2003, J COMPUT ASSIST TOMO, V27, P814, DOI 10.1097/00004728-200309000-00022
+   Huang G, 2017, PROC CVPR IEEE, P2261, DOI 10.1109/CVPR.2017.243
+   Huda W, 2015, AM J ROENTGENOL, V204, pW393, DOI 10.2214/AJR.14.13126
+   Ioffe S, 2015, PR MACH LEARN RES, V37, P448
+   Irmakci I, 2019, CONF REC ASILOMAR C, P1481, DOI [10.1109/ieeeconf44664.2019.9048671, 10.1109/IEEECONF44664.2019.9048671]
+   Johnson JM, 2019, J BIG DATA-GER, V6, DOI 10.1186/s40537-019-0192-5
+   Khalid V, 2020, DIAGNOSTICS, V10, DOI 10.3390/diagnostics10020098
+   Kocabey Y, 2004, ARTHROSCOPY, V20, P696, DOI 10.1016/j.arthro.2004.06.008
+   Krizhevsky A, 2017, COMMUN ACM, V60, P84, DOI 10.1145/3065386
+   Lao YF, 2019, MEDICINE, V98, DOI 10.1097/MD.0000000000018324
+   Liu F, 2019, RADIOL-ARTIF INTELL, V1, DOI 10.1148/ryai.2019180091
+   Manna S., 2020, ARXIV200707761
+   Martin T, 2020, DIAGNOSTICS, V10, DOI 10.3390/diagnostics10100840
+   Mayer A., 2005, ARXIV200502706
+   Mazlan SS, 2017, 2017 INTERNATIONAL CONFERENCE ON ENGINEERING TECHNOLOGY AND TECHNOPRENEURSHIP (ICE2T)
+   Metaxas D., 2007, ARXIV200709271
+   Mikolajczyk Agnieszka, 2018, 2018 International Interdisciplinary PhD Workshop (IIPhDW), P117, DOI 10.1109/IIPHDW.2018.8388338
+   Mohammed MA, 2021, CMC-COMPUT MATER CON, V66, P3289, DOI 10.32604/cmc.2021.012874
+   Mohammed MA, 2020, APPL SCI-BASEL, V10, DOI 10.3390/app10113723
+   Mohammed MA, 2018, COMPUT ELECTR ENG, V71, P372, DOI 10.1016/j.compeleceng.2018.07.044
+   Musahl V, 2019, NEW ENGL J MED, V380, P2341, DOI 10.1056/NEJMcp1805931
+   Namiri NK, 2020, RADIOL-ARTIF INTELL, V2, DOI 10.1148/ryai.2020190207
+   Naraghi AM, 2016, RADIOLOGY, V281, P22, DOI 10.1148/radiol.2016152320
+   Nenezic D, 2013, RADIOL ONCOL, V47, P19, DOI 10.2478/raon-2013-0006
+   Norouzi A, 2014, IETE TECH REV, V31, P199, DOI 10.1080/02564602.2014.906861
+   Obaid O., 2018, International Journal of Engineering & Technology, V7, P160, DOI DOI 10.14419/IJET.V7I4.36.23737
+   Prodromos CC, 2007, ARTHROSCOPY, V23, P1320, DOI 10.1016/j.arthro.2007.07.003
+   Rai R., 2020, ADV BIOMEDICAL ENG T, P473
+   Redmon J, 2016, PROC CVPR IEEE, P779, DOI 10.1109/CVPR.2016.91
+   Ronneberger O, 2015, LECT NOTES COMPUT SC, V9351, P234, DOI 10.1007/978-3-319-24574-4_28
+   Russakovsky O, 2015, INT J COMPUT VISION, V115, P211, DOI 10.1007/s11263-015-0816-y
+   Safdar Muhammad Farhan, 2020, Acta Inform Med, V28, P29, DOI 10.5455/aim.2020.28.29-36
+   Schmitt J., 2018, COCHRANE DB SYST REV, V2018, P12, DOI DOI 10.1002/14651858.CD011925.PUB2
+   Shorten C, 2019, J BIG DATA-GER, V6, DOI 10.1186/s40537-019-0197-0
+   Simonyan K, 2015, Arxiv, DOI [arXiv:1409.1556, DOI 10.48550/ARXIV.1409.1556]
+   Small H., 2017, HANDLING UNBALANCED
+   Stajduhar I, 2017, COMPUT METH PROG BIO, V140, P151, DOI 10.1016/j.cmpb.2016.12.006
+   Tan MX, 2019, PR MACH LEARN RES, V97
+   Tiulpin A, 2020, DIAGNOSTICS, V10, DOI 10.3390/diagnostics10110932
+   Tiulpin A, 2017, LECT NOTES COMPUT SC, V10270, P290, DOI 10.1007/978-3-319-59129-2_25
+   Varma M, 2019, NAT MACH INTELL, V1, P578, DOI 10.1038/s42256-019-0126-0
+   Wang L., 2015, Places205-vggnet models for scene recognition
+   Zantop T, 2005, OPER TECH ORTHOP, V15, P20, DOI 10.1053/j.oto.2004.11.011
+   Zbontar J., 2018, arXiv preprint arXiv:1811.08839, DOI DOI 10.1148/RYAI.2020190007
+   Zeng W, 2020, ARTIF INTELL REV, V53, P3153, DOI 10.1007/s10462-019-09758-9
+   Zhang C, 2019, THESIS IOWA STATE U
+   Zhang LY, 2020, J MAGN RESON IMAGING, V52, P1745, DOI 10.1002/jmri.27266
+NR 58
+TC 108
+Z9 114
+U1 2
+U2 79
+PU MDPI
+PI BASEL
+PA ST ALBAN-ANLAGE 66, CH-4052 BASEL, SWITZERLAND
+EI 2075-4418
+J9 DIAGNOSTICS
+JI Diagnostics
+PD JAN
+PY 2021
+VL 11
+IS 1
+AR 105
+DI 10.3390/diagnostics11010105
+PG 19
+WC Medicine, General & Internal
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC General & Internal Medicine
+GA PV7FP
+UT WOS:000610150000001
+PM 33440798
+OA Green Published, gold
+DA 2025-08-08
+ER
+
+PT J
+AU Sridhar, S
+   Amutharaj, J
+   Valsalan, P
+   Arthi, B
+   Ramkumar, S
+   Mathupriya, S
+   Rajendran, T
+   Waji, YA
+AF Sridhar, S.
+   Amutharaj, J.
+   Valsalan, Prajoona
+   Arthi, B.
+   Ramkumar, S.
+   Mathupriya, S.
+   Rajendran, T.
+   Waji, Yosef Asrat
+TI A Torn ACL Mapping in Knee MRI Images Using Deep Convolution Neural
+   Network with Inception-v3
+SO JOURNAL OF HEALTHCARE ENGINEERING
+LA English
+DT Article
+AB The anterior cruciate ligaments (ACL) are the fundamental structures in preserving the common biomechanics of the knees and most frequently damaged knee ligaments. An ACL injury is a tear or sprain of the ACL, one of the fundamental ligaments in the knee. ACL damage most generally happens during sports, for example, soccer, ball, football, and downhill skiing, which include sudden stops or changes in direction, jumping, and landings. Magnetic resonance imaging (MRI) has a major role in the field of diagnosis these days. Specifically, it is effective for diagnosing the cruciate ligaments and any related meniscal tears. The primary objective of this research is to detect the ACL tear from MRI knee images, which can be useful to determine the knee abnormality. In this research, a Deep Convolution Neural Network (DCNN) based Inception-v3 deep transfer learning (DTL) model was proposed for classifying the ACL tear MRI images. Preprocessing, feature extraction, and classification are the main processes performed in this research. The dataset utilized in this work was collected from the MRNet database. A total of 1,370 knee MRI images are used for evaluation. 70% of data (959 images) are used for training and testing, and 30% of data (411 images) are used in this model for performance analysis. The proposed DCNN with the Inception-v3 DTL model is evaluated and compared with existing deep learning models like VGG16, VGG19, Xception, and Inception ResNet-v28. The performance metrics like accuracy, precision, recall, specificity, and F-measure are evaluated to estimate the performance analysis of the model. The model has obtained 99.04% training accuracy and 95.42% testing accuracy in performance analysis.
+C1 [Sridhar, S.] Saveetha Inst Med & Tech Sci, Saveetha Sch Engn, Dept Comp Sci & Engn, Chennai, Tamil Nadu, India.
+   [Amutharaj, J.] RajaRajeswari Coll Engn, Dept ISE, Mysore Rd, Bangalore, Karnataka, India.
+   [Valsalan, Prajoona] Dhofar Univ, Salalah, Oman.
+   [Arthi, B.] Deemed Be Univ, Dept Comp Sci & Engn, Coll Engn & Technol, SRM Inst Sci & Technol, Chennai, Tamil Nadu, India.
+   [Ramkumar, S.] Deemed Be Univ, Dept Comp Applicat, Kalasalingam Acad Res & Educ, Tamil Nadu, India.
+   [Mathupriya, S.] Sri Sairam Inst Technol Autonomous, Dept Comp Sci & Engn, Chennai, Tamil Nadu, India.
+   [Rajendran, T.] Makeit Technol Ctr Ind Res, Coimbatore, Tamil Nadu, India.
+   [Waji, Yosef Asrat] Addis Ababa Sci & Technol Univ, Dept Chem Engn, Coll Biol & Chem Engn, Addis Ababa, Ethiopia.
+C3 Saveetha Institute of Medical & Technical Science; Saveetha School of
+   Engineering; Dhofar University; SRM Institute of Science & Technology
+   Chennai; Kalasalingam Academy of Research & Education; Addis Ababa
+   University
+RP Rajendran, T (corresponding author), Makeit Technol Ctr Ind Res, Coimbatore, Tamil Nadu, India.; Waji, YA (corresponding author), Addis Ababa Sci & Technol Univ, Dept Chem Engn, Coll Biol & Chem Engn, Addis Ababa, Ethiopia.
+EM sadeesnewmail@gmail.com; anasrajnewmail@yahoo.com;
+   prajoona.valsalan@protonmail.com; sadhanaresearch@gmail.com;
+   sugavanamphd@gmail.com; sathyavresearch@gmail.com;
+   rajendranthavasimuthuphd@gmail.com; yosef.asrat@aastu.edu.et
+RI SIVASAKTHIVEL, RAMKUMAR/Q-4168-2019; S, Mathupriya/AAE-4789-2022;
+   Valsalan, Prajoona/ABD-0235-2022; Sivasakthivel, Ramkumar/Q-4168-2019;
+   Thavasimuthu, Rajendran/X-4310-2019; B, Dr.Arthi/ABE-8670-2021; B, Dr.
+   Arthi/ABE-8670-2021; Joyson, Amutharaj/JBJ-0684-2023; S,
+   Dr.Sridhar/JCE-7147-2023
+OI Waji, Yosef Asrat/0000-0001-9308-9056; Valsalan,
+   Prajoona/0000-0002-0284-5600; Sivasakthivel,
+   Ramkumar/0000-0002-6224-6167; Thavasimuthu,
+   Rajendran/0000-0003-0759-1846; B, Dr.Arthi/0000-0001-6676-8993; Joyson,
+   Amutharaj/0000-0002-1956-4741; S, Dr.Sridhar/0000-0003-2352-3878
+CR Alan G, 2012, OPEN ORTHOPAEDICS J, V6, P506, DOI [10.2174/1874325001206010506, DOI 10.2174/1874325001206010506]
+   Ashraf R, 2020, IEEE ACCESS, V8, P105659, DOI 10.1109/ACCESS.2020.2998808
+   Awan MJ, 2021, J PERS MED, V11, DOI 10.3390/jpm11111163
+   Badza MM, 2020, APPL SCI-BASEL, V10, DOI 10.3390/app10061999
+   Bien N, 2018, PLOS MED, V15, DOI 10.1371/journal.pmed.1002699
+   Chen-Han T., 2020, P 3 C MED IM DEEP LE, V121, P784
+   Cmak Z.B., 2020, P 2020 INT INT C EL, P80, DOI [10.1109/ICESC48915.2020.9155789, DOI 10.1109/ICESC48915.2020.9155789]
+   Germann C, 2020, INVEST RADIOL, V55, P499, DOI 10.1097/RLI.0000000000000664
+   Krishnammal P. Muthu, 2019, 2019 International Conference on Communication and Signal Processing (ICCSP), P0548, DOI 10.1109/ICCSP.2019.8697915
+   Liu F., 2019, RADIOL-ARTIF INTELL, V1, P1, DOI [10.1148/ryai.2019180091, DOI 10.1148/RYAI.2019180091]
+   Liu J, 2018, BIG DATA MIN ANAL, V1, P1, DOI 10.26599/BDMA.2018.9020001
+   Mahbub H., 2019, ADV COMPUTATIONAL IN
+   Manimurugan S., 2020, J Comput Sci Intell Technol, V1, P15, DOI DOI 10.53409/MNAA.JCSIT20201205
+   Manimurugan S., 2020, J COMPUTATIONAL SCI, V1, P29
+   Ng WHA, 2011, WORLD J ORTHOP, V2, P75, DOI 10.5312/wjo.v2.i8.75
+   Pedoia V, 2019, J MAGN RESON IMAGING, V49, P400, DOI 10.1002/jmri.26246
+   Priyanka D., 2019, P 2 INT C POW EN ENV, P458, DOI [10.1109/peeic47157.2019.8976727, DOI 10.1109/PEEIC47157.2019.8976727]
+   Sreenivas E., 2020, J COMPUTATIONAL SCI, V1, P29
+   Subhas N, 2020, QUANT IMAG MED SURG, V10, P1748, DOI 10.21037/qims-20-664
+   van der List JP, 2017, ORTHOP J SPORTS MED, V5, DOI 10.1177/2325967117709966
+   Viswanath C.B., 2020, INT J SCI TECHNOLOGY, V9, P6987
+NR 21
+TC 16
+Z9 17
+U1 2
+U2 18
+PU HINDAWI LTD
+PI LONDON
+PA ADAM HOUSE, 3RD FLR, 1 FITZROY SQ, LONDON, W1T 5HF, ENGLAND
+SN 2040-2295
+EI 2040-2309
+J9 J HEALTHC ENG
+JI J. Healthc. Eng.
+PD FEB 8
+PY 2022
+VL 2022
+AR 7872500
+DI 10.1155/2022/7872500
+PG 9
+WC Health Care Sciences & Services
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Health Care Sciences & Services
+GA 0V0SJ
+UT WOS:000788056100009
+PM 35178233
+OA Green Published, gold
+DA 2025-08-08
+ER
+
+PT J
+AU Zhou, YL
+   Fu, SX
+   Yao, TQ
+   Liu, H
+   Li, HJ
+AF Zhou, Yulin
+   Fu, Shengxing
+   Yao, Tianqi
+   Liu, Hui
+   Li, Hanjun
+TI Artificial neural networks' estimations of lower-limb kinetics in
+   sidestepping: Comparison of full-body vs. lower-body landmark sets
+SO JOURNAL OF BIOMECHANICS
+LA English
+DT Article
+DE Artificial neural network; Kinetics estimation; Sidestepping; Model
+   optimization
+ID GROUND REACTION FORCES; ACL INJURY; RISK-FACTORS; PREVENTION;
+   KINEMATICS; PREDICT
+AB Artificial neural networks (ANNs) offers potential for obtaining kinetics in non-laboratory. This study compared the estimation performance for ground reaction forces (GRF) and lower-limb joint moments during sidestepping between ANNs fed with full-body and lower-body landmarks. 71 male college soccer athletes executed sidestepping while three-dimensional kinematics and kinetics were collected to calculate joint moments by inverse dynamic. To estimate GRF and lower-limb joint moments, coordinates of 18 full-body (the full-body landmarks ANN) and 11 lower-limb body landmarks (the lower-body landmarks ANN) were respectively used as inputs in ANNs. Estimation performance was evaluated using the coefficient of multiple correlations, root mean square error (RMSE), and normalized RMSE (nRMSE) between estimated and measured results. A Wilcoxon signed-rank test determined the difference in estimation performance between the two types of ANNs. Statistical parametric mapping determined the difference between the estimated and measured curves. The lower-body landmarks ANN showed lower error for sagittal knee moments (RMSE: p <0.001; nRMSE: p < 0.001), but higher error for sagittal hip (RMSE: p = 0.015) and ankle moments (RMSE: p = 0.001; nRMSE: p = 0.001). Significant differences between the lower-body landmarks ANN estimates and measurement curves were found in anterior-posterior GRF (10-12 %, p = 0.013), vertical GRF (5-15 %, p < 0.001), and hip transverse moment (1 %, p = 0.017). No significant differences were found in the estimated and measured GRF peaks. The ANN only using lower-body landmarks as inputs could accurately estimate GRF and lower-limb joint moments during sidestepping, with better performance for knee moments, while ANN using full-body landmarks performs better for hip and ankle moments.
+C1 [Zhou, Yulin; Fu, Shengxing; Li, Hanjun] Beijing Sport Univ, Sch Sport Sci, Beijing, Peoples R China.
+   [Yao, Tianqi] Natl Inst Sports Med, Sports & Hlth Sci Res Ctr, Beijing, Peoples R China.
+   [Liu, Hui] Beijing Sport Univ, China Inst Sports & Hlth Sci, Beijing, Peoples R China.
+   [Liu, Hui; Li, Hanjun] Beijing Sport Univ, Minist Educ, Key Lab Exercise Rehabil Sci, Beijing, Peoples R China.
+C3 Beijing Sport University; Beijing Sport University; Beijing Sport
+   University
+RP Li, HJ (corresponding author), Beijing Sport Univ, Sch Sport Sci, Beijing, Peoples R China.
+EM lihanjun@bsu.edu.cn
+RI Yao, Tianqi/D-8173-2019; Li, Hanjun/I-4230-2017
+FU Key Program of National Natural Science Foundation of China [:12132009];
+   Fundamental Research Funds for the Central Universities of Beijing Sport
+   University [2024TNJN009]
+FX This study was funded by Key Program of National Natural Science
+   Foundation of China (Grant Number:12132009) and the Fundamental Research
+   Funds for the Central Universities of Beijing Sport University (Grant
+   Number: 2024TNJN009) .
+CR Aljaaf AJ, 2016, IEEE IJCNN, P5168, DOI 10.1109/IJCNN.2016.7727882
+   Ancillao A, 2018, SENSORS-BASEL, V18, DOI 10.3390/s18082564
+   Batayneh W, 2020, HELIYON, V6, DOI 10.1016/j.heliyon.2020.e03669
+   Beaulieu ML, 2009, KNEE SURG SPORT TR A, V17, P968, DOI 10.1007/s00167-009-0821-1
+   BELL AL, 1989, HUM MOVEMENT SCI, V8, P3, DOI 10.1016/0167-9457(89)90020-1
+   Boswell MA, 2021, OSTEOARTHR CARTILAGE, V29, P346, DOI 10.1016/j.joca.2020.12.017
+   Brown SR, 2014, SPORTS MED, V44, P1573, DOI 10.1007/s40279-014-0225-3
+   Burnett DR, 2015, BIOMED RES INT, V2015, DOI 10.1155/2015/142562
+   Cacolice PA, 2020, J CLIN MED, V9, DOI 10.3390/jcm9092907
+   Cao Z, 2021, IEEE T PATTERN ANAL, V43, P172, DOI 10.1109/TPAMI.2019.2929257
+   Choi A, 2013, INT J PRECIS ENG MAN, V14, P475, DOI 10.1007/s12541-013-0064-4
+   Cochrane JL, 2007, J SCI MED SPORT, V10, P96, DOI 10.1016/j.jsams.2006.05.015
+   Collins SH, 2009, GAIT POSTURE, V29, P59, DOI 10.1016/j.gaitpost.2008.06.010
+   Colyer SL, 2018, SPORTS MED-OPEN, V4, DOI 10.1186/s40798-018-0139-y
+   Dai BY, 2012, RES SPORTS MED, V20, P180, DOI 10.1080/15438627.2012.680990
+   David S., 2021, 28 C INT SOC BIOM IS
+   Dorschky E, 2020, FRONT BIOENG BIOTECH, V8, DOI 10.3389/fbioe.2020.00604
+   Fluit R, 2014, J BIOMECH, V47, P2321, DOI 10.1016/j.jbiomech.2014.04.030
+   Fotso HRF, 2020, APPL ARTIF INTELL, V34, P792, DOI 10.1080/08839514.2020.1782003
+   Fohrmann D., 2020, ISBS P ARCH, P428
+   Hay J.G., 1993, BIOMECHANICS SPORTS, V4th
+   Johnson WR, 2019, J BIOMECH, V93, P185, DOI 10.1016/j.jbiomech.2019.07.002
+   Johnson WR, 2018, MED BIOL ENG COMPUT, V56, P1781, DOI 10.1007/s11517-018-1802-7
+   Joo SB, 2016, J BIOMECH, V49, P3153, DOI 10.1016/j.jbiomech.2016.07.029
+   Karatsidis A, 2017, SENSORS-BASEL, V17, DOI 10.3390/s17010075
+   Lin CF, 2012, J SPORT HEALTH SCI, V1, P36, DOI 10.1016/j.jshs.2012.01.001
+   Lin F, 2016, IEEE T IND INFORM, V12, P2281, DOI 10.1109/TII.2016.2585643
+   Long T, 2024, COMPUT METHOD BIOMEC, V27, P1057, DOI 10.1080/10255842.2023.2224912
+   Meechan D, 2022, J SPORT SCI, V40, P1658, DOI 10.1080/02640414.2022.2091351
+   Moses B, 2012, RES SPORTS MED, V20, P157, DOI 10.1080/15438627.2012.680633
+   Mundt M, 2023, SENSORS-BASEL, V23, DOI 10.3390/s23010078
+   Mundt M, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21134535
+   Mundt M, 2019, MED BIOL ENG COMPUT, V57, P1833, DOI 10.1007/s11517-019-02000-2
+   Ravera EP, 2021, J BIOMECH, V129, DOI 10.1016/j.jbiomech.2021.110810
+   Sadeqi S, 2023, AM J SPORT MED, V51, P2098, DOI 10.1177/03635465231174899
+   Song K., 2023, bioRxiv
+   Wang DM, 2023, J SPORT SCI, V41, P955, DOI 10.1080/02640414.2023.2251767
+   Winter D.A, 2009, Biomechanics and motor control of human movement
+   Yang C, 2018, AM J SPORT MED, V46, P3014, DOI 10.1177/0363546518793393
+   Yu B, 1999, J APPL BIOMECH, V15, P318, DOI 10.1123/jab.15.3.318
+NR 40
+TC 0
+Z9 0
+U1 3
+U2 3
+PU ELSEVIER SCI LTD
+PI London
+PA 125 London Wall, London, ENGLAND
+SN 0021-9290
+EI 1873-2380
+J9 J BIOMECH
+JI J. Biomech.
+PD MAR
+PY 2025
+VL 181
+AR 112548
+DI 10.1016/j.jbiomech.2025.112548
+EA JAN 2025
+PG 8
+WC Biophysics; Engineering, Biomedical
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Biophysics; Engineering
+GA W3K6K
+UT WOS:001417611400001
+PM 39884063
+DA 2025-08-08
+ER
+
+PT J
+AU Szulc, AM
+   Prokopowicz, P
+   Mikolajewski, D
+AF Szulc, Adam Michal
+   Prokopowicz, Piotr
+   Mikolajewski, Dariusz
+TI Use of AI methods to assessment of lower limb peak torque in deaf and
+   hearing football players group
+SO ACTA OF BIOENGINEERING AND BIOMECHANICS
+LA English
+DT Article
+DE Biodex; soccer; hearing-impaired and deaf football players; deaf
+   non-training; computational model; artificial intelligence
+ID PERFORMANCE; STRENGTH
+AB Purpose: Monitoring and assessing the level of lower limb motor skills using the Biodex System plays an important role in the training of football players and in post-traumatic rehabilitation. The aim of this study was to build and test an artificial intelligence-based model to assess the peak torque of the lower limb extensors and flexors. The model was based on real-world results in three groups: hearing (n = 19) and deaf football players (n = 28) and non-training deaf pupils (n = 46).Methods: The research used a 4-layer forward CNN neural network with two hidden layers with typical normalization for small data sets and Multilayer Perceptron (MLP) based on MatlabR2023a software with Neural Networks and Deep Learning toolkits and semiautomated learning algorithm selection using ML.NET.Results: The 70-90% accuracy shown in the article is sufficient here. AI provides a highly accurate, objective and efficient means of assessing neuromuscular performance, which can improve injury prevention and rehabilitation strategies.Conclusions: The high accuracy shows that AI-based models can help with this, but their wider practical implementation requires further cross-disciplinary research. AI, and in particular MLP and CNN can support both training methods and various gaming aspects. The contribution of the research is to use an innovative approach to derive computational rules/guidelines from an explicitly given dataset and then identify the relevant physiological torque of the lower limb extensors and flexors in the knee joint. The model complements existing methodologies for describing physiology of peak torque of lower limbs with using fuzzy logic, with a so-called dynamic norm built into the model.
+C1 [Szulc, Adam Michal] Kazimierz Wielki Univ, Fac Hlth Sci & Phys Educ, Bydgoszcz, Poland.
+   [Prokopowicz, Piotr; Mikolajewski, Dariusz] Kazimierz Wielki Univ, Fac Comp Sci, Bydgoszcz, Poland.
+C3 Kazimierz Wielki University; Kazimierz Wielki University
+RP Szulc, AM (corresponding author), Kazimierz Wielki Univ, Fac Hlth Sci & Phys Educ, Bydgoszcz, Poland.
+EM aszul@ukw.edu.pl
+RI Prokopowicz, Piotr/H-7287-2015
+CR A sai A., 2021, Exp. Ther. Med., V22, P1351
+   Aasheim C, 2018, BMJ OPEN SPORT EXERC, V4, DOI 10.1136/bmjsem-2018-000391
+   Ahmed M, 2022, SUSTAINABILITY-BASEL, V14, DOI 10.3390/su142214738
+   Alemdaroglu U, 2012, J HUM KINET, V31, P149, DOI 10.2478/v10078-012-0016-6
+   Andersson SH, 2017, BRIT J SPORT MED, V51, P1073, DOI 10.1136/bjsports-2016-096226
+   [Anonymous], 2023, Front Psychol., V14
+   [Anonymous], 2019, SENSORS-BASEL, DOI DOI 10.3390/s19143094
+   [Anonymous], 2022, R. Soc. Open Sci., V9
+   Awan MJ, 2021, ELECTRONICS-SWITZ, V10, DOI 10.3390/electronics10192350
+   Barnes M, 2018, J HEALTHC INFORM RES, V2, P99, DOI 10.1007/s41666-018-0024-y
+   BHUYAN H.K., 2022, Big data analytics and machine intelligence in biomedical and health informatics
+   Bona CC, 2017, J SPORT MED PHYS FIT, V57, P923, DOI 10.23736/S0022-4707.16.06458-6
+   Cust EE, 2019, J SPORT SCI, V37, P568, DOI 10.1080/02640414.2018.1521769
+   D anek J., 2019, Acta Bioeng. Biomech., V21, P31
+   Delvaux F, 2023, SPORT BIOMECH, V22, P689, DOI 10.1080/14763141.2020.1750681
+   Diker G, 2022, INT J ENV RES PUB HE, V19, DOI 10.3390/ijerph19127471
+   Dumitrescu C, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21082617
+   Green B, 2018, BRIT J SPORT MED, V52, P329, DOI 10.1136/bjsports-2017-098101
+   Kabacinski J, 2022, INT J ENV RES PUB HE, V19, DOI 10.3390/ijerph19020671
+   Kawala-Janik A., 2016, Studies in Logic, Grammar and Rhetoric, V47, P103, DOI 10.1515/slgr-2016-0049
+   Kellis E, 2023, J SPORT HEALTH SCI, V12, P343, DOI 10.1016/j.jshs.2022.01.002
+   Kim D, 2011, ISOKINET EXERC SCI, V19, P1, DOI 10.3233/IES-2011-0406
+   LEHNERT M., 2017, The Open Sports Sciences Journal, V10, P27, DOI [10.2174/1875399X01710010027, DOI 10.2174/1875399X01710010027]
+   P rokopowicz P., 2014, Lecture Notes in Computer Science, V8467
+   Pietraszewska J, 2020, APPL SCI-BASEL, V10, DOI 10.3390/app10030783
+   Prokopowicz P, 2019, INFORM SCIENCES, V470, P1, DOI 10.1016/j.ins.2018.08.045
+   RADIVOJE R., 2023, Technol. Health Care
+   Read PJ, 2022, J SPORT SCI, V40, P871, DOI 10.1080/02640414.2021.2022275
+   S truzik A., 2019, Appl. Bionics Biomech.
+   S zulc A.M., 2018, Human Movement, V20, P80
+   Sliwowski R, 2017, PLOS ONE, V12, DOI 10.1371/journal.pone.0182177
+   Szulc A, 2023, SENSORS-BASEL, V23, DOI 10.3390/s23031117
+   Szulc AM, 2017, ACTA BIOENG BIOMECH, V19, P127, DOI 10.5277/ABB-00907-2017-02
+   T atlicioglu E., 2020, Turk. J. Sports Med., V55, P192, DOI [10.5152/tjsm.2020.175, DOI 10.5152/TJSM.2020.175]
+   van den Tillaar R, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21072288
+   Wang HSH, 2023, RESOUR CONSERV RECY, V190, DOI 10.1016/j.resconrec.2022.106847
+   Wazny M, 2014, NEUROCOMPUTING, V135, P139, DOI 10.1016/j.neucom.2013.12.043
+   Wrigley TV, 2000, ISOKINETICS IN HUMAN PERFORMANCE, P407
+   Yilmaz AK, 2019, PHYS EDUC STUD, V23, P209, DOI 10.15561/20755279.2019.0408
+   Zhang YX, 2019, COMPUT BIOL MED, V106, P33, DOI 10.1016/j.compbiomed.2019.01.009
+NR 40
+TC 0
+Z9 0
+U1 7
+U2 7
+PU SCIENDO
+PI WARSAW
+PA BOGUMILA ZUGA 32A, WARSAW, MAZOVIA, POLAND
+SN 1509-409X
+EI 2450-6303
+J9 ACTA BIOENG BIOMECH
+JI Acta Bioeng. Biomech.
+PD SEP 1
+PY 2024
+VL 26
+IS 3
+BP 123
+EP 134
+DI 10.37190/abb-02474-2024-02
+PG 12
+WC Biophysics; Engineering, Biomedical
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Biophysics; Engineering
+GA W0C6Z
+UT WOS:001415368000002
+PM 39869478
+OA gold
+DA 2025-08-08
+ER
+
+PT J
+AU Keshvari, B
+   Lehoang, L
+   Senner, V
+AF Keshvari, Bahador
+   Lehoang, Long
+   Senner, Veit
+TI Investigating the effect of outsole configurations on rotational and
+   translational traction using a mechanical prosthetic foot
+SO SPORTS ENGINEERING
+LA English
+DT Article
+DE Traction; Outsole configurations; Rotational traction; Translational
+   traction
+ID PLANTAR PRESSURE; SOCCER SHOES; SURFACE; INJURY; PERFORMANCE; DESIGN;
+   RISK; BEHAVIOR; SERIES; FORCE
+AB Studded football boots and their interaction with the pitch surface play a major role in generating traction and on the risk of injuries and performance. The aim of this study was to establish a methodological framework to predict a safe zone of traction for different specific football movements in natural preloads. We measured peak pressure distribution among 17 male football players in four specific football movements (cutting 135 degrees, sprinting, turning, and penalty kick) on artificial turf using a baseline football boot with an insole pressure sensor. A mechanical prosthetic foot was adjusted to replicate similar peak pressure distribution based on these four movements. Traction was measured under three preloads: 400, 600, and 800 N. They were lower than those measured with the players to avoid damage to the mechanical test device. This procedure was conducted for seven different outsole configurations. Rotational and translational traction was estimated for high preloads (above 2000 N) using an artificial neural network. Our findings show pressure distribution is an important bridge between subjective measurement (field tests) and objective measurement (laboratory tests) for accurate traction measurement. Artificial neural networks can aid in finding the upper and lower ranges of traction in the natural preloads. Such findings could help footwear developers, trainers, players, and governing institutions to choose an appropriate football boot outsole according to the safe zone of traction established in this study.
+C1 [Keshvari, Bahador; Lehoang, Long; Senner, Veit] Tech Univ Munich, Sch Engn & Design, Munich, Germany.
+C3 Technical University of Munich
+RP Keshvari, B (corresponding author), Tech Univ Munich, Sch Engn & Design, Munich, Germany.
+EM Bahador.keshvari@tum.de
+FU Projekt DEAL
+FX Open Access funding enabled and organized by Projekt DEAL.
+CR Abdelhamid D, 2016, J Multidiscip Eng Sci Technol, V3, P4709
+   [Anonymous], 2022, FIFA Natural-Pitch Rating System Natural Playing Surfaces Quality Programme
+   Aoki H, 2010, CLIN J SPORT MED, V20, P1, DOI 10.1097/JSM.0b013e3181c967cd
+   ASTM Committee F08, 2012, Test method for traction characteristics of the athletic shoe-sports surface interface, DOI [10.1520/F2333-04R11, DOI 10.1520/F2333-04R11]
+   Barratt GK, 2021, SENSORS-BASEL, V21, DOI 10.3390/s21072418
+   Björklund G, 2019, FRONT PHYSIOL, V10, DOI 10.3389/fphys.2019.00506
+   Blackburn S, 2003, 19 C INT SOC BIOM
+   BONSTINGL RW, 1975, MED SCI SPORT EXER, V7, P127
+   Braun BJ, 2019, ARCH APPL MECH, V89, P2351, DOI 10.1007/s00419-019-01582-5
+   Clarke JD, 2008, ENGINEERING OF SPORT 7, VOL 1, P605, DOI 10.1007/978-2-287-09411-8_71
+   Dayakidis MK, 2006, CLIN BIOMECH, V21, P405, DOI 10.1016/j.clinbiomech.2005.11.010
+   Devarajan M, 2019, MULTIMED TOOLS APPL, V78, P32695, DOI 10.1007/s11042-018-6898-0
+   Dowling AV, 2010, AM J SPORT MED, V38, P478, DOI 10.1177/0363546509348374
+   Eils E, 2004, AM J SPORT MED, V32, P140, DOI 10.1177/0363546503258932
+   Fleming P., 2020, P 5 INT C INT SPORTS, Vvol. 49, P130
+   Grund T, 2007, SPORTS ENG, V10, P55, DOI 10.1007/BF02844202
+   Grund T, 2010, PROCEDIA ENGINEER, V2, P2783, DOI 10.1016/j.proeng.2010.04.066
+   Hennig EM., 2006, Orthopadie Schuhtechnik, V6, P20
+   Hennig EM, 2010, FOOTWEAR SCI, V2, P3, DOI 10.1080/19424281003691999
+   Kirk B., 2006, The engineering of sport 6, DOI [10.1007/978-0-387-45951-6_72, DOI 10.1007/978-0-387-45951-6_72]
+   Knye M, 2016, PROCEDIA ENGINEER, V147, P342, DOI 10.1016/j.proeng.2016.06.305
+   Lambson RB, 1996, AM J SPORT MED, V24, P155, DOI 10.1177/036354659602400206
+   Lehner S, 2013, PROCEDIA ENGINEER, V60, P325, DOI 10.1016/j.proeng.2013.07.010
+   Livesay GA, 2006, AM J SPORT MED, V34, P415, DOI 10.1177/0363546505284182
+   Nagahara R, 2018, P I MECH ENG P-J SPO, V232, P369, DOI 10.1177/1754337117751730
+   Nuhu A, 2021, PLOS ONE, V16, DOI 10.1371/journal.pone.0251839
+   Olsen OE, 2003, SCAND J MED SCI SPOR, V13, P299, DOI 10.1034/j.1600-0838.2003.00329.x
+   Pedroza A, 2010, MED SCI SPORT EXER, V42, P1754, DOI 10.1249/MSS.0b013e3181d7d307
+   Potthast W., 2010, SPORTS TECHNOLOGY, V3, P5, DOI DOI 10.1080/19346190.2010.504278
+   Schrier NM, 2014, FOOTWEAR SCI, V6, P69, DOI 10.1080/19424280.2014.886302
+   Silva DCF, 2017, APPL BIONICS BIOMECH, V2017, DOI 10.1155/2017/1305479
+   Smith, 2004, Sports Engineering, V7, P159, DOI [DOI 10.1007/BF02844054, https://doi.org/10.1007/BF02844054]
+   Sterzing T., 2007, Orthopadie Technik, V58, P646
+   Sterzing T, 2008, EXERC SPORT SCI REV, V36, P91, DOI 10.1097/JES.0b013e318168ece7
+   Sterzing T, 2009, FOOTWEAR SCI, V1, P5, DOI 10.1080/19424280902915350
+   Stöggl T, 2017, J SPORT SCI, V35, P196, DOI 10.1080/02640414.2016.1161205
+   Teymouri M, 2017, PLOS ONE, V12, DOI 10.1371/journal.pone.0187359
+   Thomson A, 2022, FOOTWEAR SCI, V14, P58, DOI 10.1080/19424280.2022.2038690
+   Thomson A, 2019, PLOS ONE, V14, DOI 10.1371/journal.pone.0216364
+   Udofa A, 2017, 35 C INT SOC BIOM SP
+   Valiant G., 1990, Natural and Artificial Playing Fields: Characteristics and Safety Features, P61
+   VALIANT GA, 1985, MED SCI SPORT EXER, V17, P222, DOI 10.1249/00005768-198504000-00197
+   Villwock MR, 2009, AM J SPORT MED, V37, P518, DOI 10.1177/0363546508328108
+   Wannop JW, 2016, J SPORT SCI, V34, P613, DOI 10.1080/02640414.2015.1066023
+   Wannop JW, 2013, MED SCI SPORT EXER, V45, P2137, DOI 10.1249/MSS.0b013e318299ac56
+   Wannop JW, 2012, SPORTS ENG, V15, P111, DOI 10.1007/s12283-012-0091-x
+   Wong PL, 2007, BRIT J SPORT MED, V41, P84, DOI 10.1136/bjsm.2006.030908
+   World Med Assoc, 2013, JAMA-J AM MED ASSOC, V310, P2191, DOI 10.1001/jama.2013.281053
+   Xiong XS, 2018, IND LUBR TRIBOL, V70, P273, DOI 10.1108/ILT-05-2016-0120
+NR 49
+TC 3
+Z9 3
+U1 0
+U2 5
+PU SPRINGER LONDON LTD
+PI LONDON
+PA 236 GRAYS INN RD, 6TH FLOOR, LONDON WC1X 8HL, ENGLAND
+SN 1369-7072
+EI 1460-2687
+J9 SPORTS ENG
+JI Sports Eng.
+PD DEC
+PY 2023
+VL 26
+IS 1
+AR 43
+DI 10.1007/s12283-023-00436-2
+PG 14
+WC Sport Sciences
+WE Emerging Sources Citation Index (ESCI)
+SC Sport Sciences
+GA U0QV1
+UT WOS:001081947200001
+OA hybrid
+DA 2025-08-08
+ER
+
+PT J
+AU Bartlett, JD
+   O'Connor, F
+   Pitchford, N
+   Torres-Ronda, L
+   Robertson, SJ
+AF Bartlett, Jonathan D.
+   O'Connor, Fergus
+   Pitchford, Nathan
+   Torres-Ronda, Lorena
+   Robertson, Samuel J.
+TI Relationships Between Internal and External Training Load in Team-Sport
+   Athletes: Evidence for an Individualized Approach
+SO INTERNATIONAL JOURNAL OF SPORTS PHYSIOLOGY AND PERFORMANCE
+LA English
+DT Article
+DE elite athletes; monitoring; training prescription; RPE; GPS
+ID ELITE AUSTRALIAN FOOTBALLERS; PERCEIVED EXERTION; SOCCER PLAYERS; INJURY
+   RISK; MOVEMENT DEMANDS; RULES FOOTBALL; RELIABILITY; PERFORMANCE;
+   VALIDITY; QUANTIFICATION
+AB The aim of this study was to quantify and predict relationships between rating of perceived exertion (RPE) and GPS training-load (IL) variables in professional Australian football (AF) players using group and individualized modeling approaches. Methods: TL data (GPS and RPE) for 41 professional AF players were obtained over a period of 27 wk. A total of 2711 training observations were analyzed with a total of 66 +/- 13 sessions/player (range 39-89). Separate generalized estimating equations (GEEs) and artificial-neural-network analyses (ANNs) were conducted to determine the ability to predict RPE from TL variables (ie, session distance, high-speed running [HSR], HSR %, m/min) on a group and individual basis. Results: Prediction error for the individualized ANN (root-mean-square error [RMSE] L24 +/- 0.41) was lower than the group ANN (RMSE 1.42 +/- 0.44 ), individualized GEE (RMSE 1.58 +/- 0.41), and group GEE (RMSE 1.85 +/- 0.49). Both the GEE and ANN models determined session distance as the most important predictor of RPE. Furthermore, importance plots generated from the ANN revealed session distance as most predictive of RPE in 36 of the 41 players, whereas HSR was predictive of RPE in just 3 players and m/min was predictive of RPE in just 2 players. Conclusions: This study demonstrates that machine learning approaches may outperform more traditional methodologies with respect to predicting athlete responses to TL. These approaches enable further individualization of load monitoring, leading to more accurate training prescription and evaluation.
+C1 [Bartlett, Jonathan D.; O'Connor, Fergus; Pitchford, Nathan; Robertson, Samuel J.] Victoria Univ, Inst Sport Exercise & Act Living, Melbourne, Vic, Australia.
+   [Torres-Ronda, Lorena] Texas A&M Univ, Exercise & Sport Nutr Lab, Dept Hlth & Kinesiol, College Stn, TX USA.
+C3 Victoria University; Texas A&M University System; Texas A&M University
+   College Station
+RP Bartlett, JD (corresponding author), Victoria Univ, Inst Sport Exercise & Act Living, Melbourne, Vic, Australia.
+EM Jon.Bartlett@vu.edu.au
+RI Bartlett, Jonathan/AAF-8293-2020; OConnor, Fergus/HDL-8114-2022
+OI Pitchford, Nathan/0000-0003-3169-9347; O'Connor,
+   Fergus/0000-0001-9509-7682; Robertson, Samuel/0000-0002-8330-0011
+CR Barrett S, 2014, INT J SPORT PHYSIOL, V9, P945, DOI 10.1123/ijspp.2013-0418
+   BORG G, 1985, EUR J APPL PHYSIOL, V54, P343, DOI 10.1007/BF02337176
+   Borresen J, 2008, INTJ SPORT PHYSIOL, V3, P16, DOI 10.1123/ijspp.3.1.16
+   Bouchard C, 2001, MED SCI SPORT EXER, V33, pS446, DOI 10.1097/00005768-200106001-00013
+   Bradley WJ, 2015, J STRENGTH COND RES, V29, P534, DOI 10.1519/JSC.0000000000000631
+   Casamichana D, 2013, J STRENGTH COND RES, V27, P369, DOI 10.1519/JSC.0b013e3182548af1
+   Chai T, 2014, GEOSCI MODEL DEV, V7, P1247, DOI 10.5194/gmd-7-1247-2014
+   Colby MJ, 2014, J STRENGTH COND RES, V28, P2244, DOI 10.1519/JSC.0000000000000362
+   Coutts AJ, 2010, J SCI MED SPORT, V13, P543, DOI 10.1016/j.jsams.2009.09.004
+   de Vries SI, 2011, MED SCI SPORT EXER, V43, P101, DOI 10.1249/MSS.0b013e3181e5797d
+   Dutt-Mazumder A, 2011, SPORTS MED, V41, P1003, DOI 10.2165/11593950-000000000-00000
+   Gabbett TJ, 2014, SPORTS MED, V44, P989, DOI 10.1007/s40279-014-0179-5
+   Gallo T, 2015, J SPORT SCI, V33, P467, DOI 10.1080/02640414.2014.947311
+   Gaudino P, 2015, INT J SPORT PHYSIOL, V10, P860, DOI 10.1123/ijspp.2014-0518
+   Gaudino P, 2014, HUM MOVEMENT SCI, V36, P123, DOI 10.1016/j.humov.2014.05.006
+   Hecksteden A, 2015, J APPL PHYSIOL, V118, P1450, DOI 10.1152/japplphysiol.00714.2014
+   Hopkins WG, 2009, MED SCI SPORT EXER, V41, P3, DOI 10.1249/MSS.0b013e31818cb278
+   Hulin BT, 2016, BRIT J SPORT MED, V50, P231, DOI 10.1136/bjsports-2015-094817
+   Johnston RJ, 2014, J STRENGTH COND RES, V28, P1649, DOI 10.1519/JSC.0000000000000323
+   Loader J, 2012, INT J SPORTS SCI COA, V7, P57, DOI 10.1260/1747-9541.7.1.57
+   Lovell TWJ, 2013, INT J SPORT PHYSIOL, V8, P62, DOI 10.1123/ijspp.8.1.62
+   Pfeiffer M, 2012, HUM MOVEMENT SCI, V31, P344, DOI 10.1016/j.humov.2010.11.004
+   Ritchie D, 2016, INT J SPORT PHYSIOL, V11, P474, DOI 10.1123/ijspp.2015-0294
+   Robertson S, 2016, J SPORT SCI, V34, P637, DOI 10.1080/02640414.2015.1066026
+   Rogalski B, 2013, J SCI MED SPORT, V16, P499, DOI 10.1016/j.jsams.2012.12.004
+   Scott TJ, 2013, J STRENGTH COND RES, V27, P270, DOI 10.1519/JSC.0b013e3182541d2e
+   Thorpe RT, 2015, INT J SPORT PHYSIOL, V10, P958, DOI 10.1123/ijspp.2015-0004
+   Wallace LK, 2014, EUR J APPL PHYSIOL, V114, P11, DOI 10.1007/s00421-013-2745-1
+   Weston M, 2015, J SCI MED SPORT, V18, P704, DOI 10.1016/j.jsams.2014.09.001
+NR 29
+TC 139
+Z9 154
+U1 4
+U2 74
+PU HUMAN KINETICS PUBL INC
+PI CHAMPAIGN
+PA 1607 N MARKET ST, PO BOX 5076, CHAMPAIGN, IL 61820-2200 USA
+SN 1555-0265
+EI 1555-0273
+J9 INT J SPORT PHYSIOL
+JI Int. J. Sport Physiol. Perform.
+PD FEB
+PY 2017
+VL 12
+IS 2
+BP 230
+EP 234
+DI 10.1123/ijspp.2015-0791
+PG 5
+WC Physiology; Sport Sciences
+WE Science Citation Index Expanded (SCI-EXPANDED)
+SC Physiology; Sport Sciences
+GA EQ7EA
+UT WOS:000398245200014
+PM 27194668
+OA Green Accepted
+DA 2025-08-08
+ER
+
+EF

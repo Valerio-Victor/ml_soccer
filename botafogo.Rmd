@@ -1,0 +1,56 @@
+---
+title: "Relatório de Jogo"
+subtitle: "Botafogo é Bairro"
+date: "`r Sys.Date()`"
+output:
+  rmdformats::downcute:
+    self_contained: true
+    default_style: "light"
+    downcute_theme: "default"
+---
+
+# INTRODUÇÃO
+
+
+
+```{r echo=FALSE, message=FALSE, warning=FALSE}
+library(worldfootballR)
+library(ggsoccer)
+library(ggplot2)
+library(magrittr)
+library(plotly)
+
+
+chutes_jogo <- fb_match_shooting(
+  match_url = 'https://fbref.com/en/matches/179c493f/Botafogo-RJ-Palmeiras-August-17-2025-Serie-A')
+
+chutes_botafogo <- chutes_jogo %>% 
+  janitor::clean_names() %>% 
+  dplyr::transmute(squad = squad, 
+                   player = player,
+                   xg = as.numeric(x_g), 
+                   psxg = as.numeric(p_sx_g)) %>% 
+  dplyr::filter(squad == 'Botafogo (RJ)') %>% 
+  dplyr::mutate(execucao = (psxg - xg)/xg*100) %>% 
+  dplyr::group_by(player) %>% 
+  dplyr::summarise(soma_xg = sum(xg),
+                   soma_psxg = sum(psxg))
+
+g <- chutes_botafogo %>% 
+  dplyr::mutate(player = forcats::fct_reorder(player, soma_xg)) %>% 
+  ggplot() + 
+  geom_col(aes(x = soma_xg, y = player)) + 
+  labs(title = 'Jogador com Maior Chance de Gol',
+       y = '',
+       x = 'Soma de xG no Jogo')
+
+
+ggplotly(g)
+
+maior <- chutes_botafogo %>% 
+  dplyr::arrange(desc(soma_xg)) %>% 
+  head(n = 1) 
+```
+
+
+Nessa partida o jogador com maior chance de gol foi o **`r maior$player`**.
